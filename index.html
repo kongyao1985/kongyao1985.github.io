@@ -1,16 +1,16 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-theme="light">
+<html lang="zh-CN" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>拾光笔记 · 个人博客</title>
-  <meta name="description" content="一个关于写作、技术与日常的个人博客。">
-  <meta property="og:title" content="拾光笔记 · 个人博客">
-  <meta property="og:description" content="一个关于写作、技术与日常的个人博客。">
+  <title>APEX ARCHIVE · 机车服文化志</title>
+  <meta name="description" content="机车服文化志：F1 方程式赛车服、摩托车机车服、F1 赛车服设计的滑雪服，phenix、GW SPORT、Yamaha、Honda、ellesse、ASICS 品牌档案与百年速度装备文化史。">
+  <meta property="og:title" content="APEX ARCHIVE · 机车服文化志">
+  <meta property="og:description" content="为速度缝制的衣服：赛车服、机车服与竞速雪服的装备档案。">
   <meta property="og:type" content="website">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23c2410c'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='serif'%3E%E6%8B%BE%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23e04a2f'/%3E%3Cpath d='M12 44h10l6-14 6 14h10l-9-24h-8z' fill='%23fff'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="assets/style.css">
-  <script src="assets/posts.js"></script>
+  <script src="assets/content.js"></script>
   <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
   <script defer src="https://cdn.busuanzi.cc/busuanzi/3.6.9/busuanzi.min.js"></script>
 </head>
@@ -18,18 +18,23 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#/" aria-label="返回首页">
-        <span class="brand-mark">拾</span>
+        <span class="brand-mark">A</span>
         <span class="brand-text">
-          <strong>拾光笔记</strong>
-          <small>Notes on life &amp; code</small>
+          <strong>APEX ARCHIVE</strong>
+          <small>机车服文化志</small>
         </span>
       </a>
-      <nav class="nav" aria-label="主导航">
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="展开导航" aria-expanded="false">☰</button>
+      <nav class="nav" id="mainNav" aria-label="主导航">
         <a href="#/" data-nav="home">首页</a>
-        <a href="#/archive" data-nav="archive">归档</a>
+        <a href="#/category/f1" data-nav="category">装备谱系</a>
+        <a href="#/brands" data-nav="brands">品牌档案</a>
+        <a href="#/classics" data-nav="classics">经典款式</a>
+        <a href="#/history" data-nav="history">文化史</a>
+        <a href="#/essays" data-nav="essays">专栏</a>
         <a href="#/about" data-nav="about">关于</a>
       </nav>
-      <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换深色模式" title="切换深色模式">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换深浅色" title="切换深浅色">
         <span class="icon-moon" aria-hidden="true">☾</span>
         <span class="icon-sun" aria-hidden="true">☀</span>
       </button>
@@ -41,9 +46,9 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
-        <span class="footer-brand">拾光笔记</span>
+        <span class="footer-brand">APEX ARCHIVE</span>
         <span class="footer-sep">·</span>
-        <span>用文字留住值得记住的事</span>
+        <span>机车服文化志 · 为速度缝制的衣服</span>
       </div>
       <div class="footer-meta">
         <span class="visitor-count" title="匿名访问统计由不蒜子提供">
@@ -52,9 +57,9 @@
           浏览 <strong id="busuanzi_site_pv">--</strong> 次
         </span>
         <span class="footer-sep">·</span>
-        <span>© <span id="year"></span> 拾光笔记</span>
+        <span>© <span id="year"></span> APEX ARCHIVE</span>
         <span class="footer-sep">·</span>
-        <a href="#/about">关于我</a>
+        <a href="#/about">关于本站</a>
       </div>
     </div>
   </footer>
