@@ -130,7 +130,7 @@
       </section>
 
       <section class="section">
-        ${sectionHead("核心厂牌档案", "MANUFACTURERS & HERITAGE", { href: "#/brands", text: "六家品牌详解 →" })}
+        ${sectionHead("核心厂牌档案", "MANUFACTURERS & HERITAGE", { href: "#/brands", text: "十家品牌详解 →" })}
         <div class="brand-grid">${BRANDS.map(brandCard).join("")}</div>
       </section>
 
@@ -197,9 +197,9 @@
       <a class="back-link" href="#/">← 返回首页</a>
       <div class="panel">
         <div class="panel-header">
-          <span class="panel-kicker">MANUFACTURERS · 06 CORE ARCHIVES</span>
+          <span class="panel-kicker">MANUFACTURERS · ${BRANDS.length} CORE ARCHIVES</span>
           <h1>厂牌档案</h1>
-          <p>从日本滑雪与骑行机能，到意大利运动时尚与工厂车队涂装——六家塑造了速度穿着面貌的厂家。</p>
+          <p>从日本滑雪与骑行机能，到意大利皮革工艺、美式机车文化与工厂车队涂装——十家核心厂牌的完整档案，另附六家延伸谱系。</p>
         </div>
         <div class="notice"><strong>名称小注：</strong>常见名录里写作「WGsport」的，通常是日本 Goldwin 旗下的 <strong>GW SPORT</strong>（现 GOLDWIN MOTORCYCLE）；而「ascia」在本站按品类语境对应为 <strong>ASICS 亚瑟士</strong>。两处均已在档案中说明。</div>
         <div class="brand-grid" style="margin-top:24px">${BRANDS.map(brandCard).join("")}</div>

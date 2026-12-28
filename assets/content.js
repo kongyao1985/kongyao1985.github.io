@@ -13,7 +13,7 @@ const SITE = {
   role: "独立装备文化档案 · 速度美学研究",
   about: [
     "「机车服文化志」是一份聚焦赛车服、摩托车骑行服与竞速滑雪服的独立档案。我们关心的不只是衣服好不好看，而是它为什么长成这样：每一次面料革新、每一条安全法规、每一块赞助商贴片背后，都是速度与生存之间的博弈。",
-    "这里收录三条互相纠缠的谱系：F1 方程式赛车服、摩托车机车服，以及把 F1 赛车服设计语言带进雪场的竞速滑雪服；也记录 phenix、GW SPORT（GOLDWIN MOTORCYCLE）、Yamaha、Honda、ellesse、ASICS 等厂牌如何用各自的技术与审美，塑造了「速度穿着」的百年视觉史。",
+    "这里收录三条互相纠缠的谱系：F1 方程式赛车服、摩托车机车服，以及把 F1 赛车服设计语言带进雪场的竞速滑雪服；也记录 phenix、GW SPORT（GOLDWIN MOTORCYCLE）、Yamaha、Honda、ellesse、ASICS，以及 Alpinestars、DAINESE、Schott NYC、BOGNER 等十家核心厂牌，加上 Sparco、RS-TAICHI、Lewis Leathers、Colmar、Perfect Moment、PUMA 等延伸谱系，如何用各自的技术与审美塑造了「速度穿着」的百年视觉史。",
     "本站为纯静态文化资料站，内容基于公开品牌史料与赛事规则整理，供装备爱好者阅读与考据。"
   ],
   links: [
@@ -76,7 +76,7 @@ const CATEGORIES = [
       { k: "连体皮衣", v: "1950 年杰夫·杜克（Geoff Duke）首次在曼岛 TT 使用" },
       { k: "皮革", v: "全粒面袋鼠皮 / 牛皮，兼顾轻量与抗撕裂" },
       { k: "空气动力", v: "1980–90 年代加入背部驼峰，减少头盔后湍流" },
-      { k: "气囊", v: "1998 年首款气囊背心；2018 年起 MotoGP 强制配备" }
+      { k: "气囊", v: "1995 D-air 雏形 / 2007 赛场实战 / 2009 Tech-Air 登陆 MotoGP；2018 FIM 强制" }
     ],
     sections: [
       {
@@ -89,7 +89,7 @@ const CATEGORIES = [
       },
       {
         h: "气囊时代：80 毫秒内的保护",
-        p: "1998 年第一件气囊背心问世，最初通过连接摩托车的拉索触发；如今电子式气囊由加速度计与陀螺仪监测姿态，在碰撞或飞出瞬间约 45–80 毫秒内充气，覆盖锁骨、肩部、背部与胸部。Dainese 的 D-Air® 是最具代表性的系统，2018 年起 FIM 要求 MotoGP 赛车服必须配备气囊。技术与工艺上，意大利的 Alpinestars、Dainese 与日本的 RS-Taichi、KOMINE、GW SPORT 共同构成了当代机车服版图。"
+        p: "电子式气囊的构想可追溯到 1995 年 Lino Dainese 在餐巾纸上画下的草图：2000 年 D-air® 原型在慕尼黑 Intermot 公开，2007 年瓦伦西亚大奖赛 D-air® racing 首次在摔车中自动触发，2011 年面向公众发售；Alpinestars 的 Tech-Air® 则在 2009 年登陆 MotoGP。传感器以加速度计与陀螺仪监测姿态，在碰撞或飞出瞬间数十毫秒内充气，覆盖锁骨、肩部、背部与胸部。2018 年起 FIM 要求 MotoGP 赛车服必须配备气囊。意大利的 Alpinestars、Dainese 与日本的 RS-TAICHI、KOMINE、GW SPORT 共同构成当代机车服版图。"
       }
     ],
     highlights: [
@@ -113,12 +113,12 @@ const CATEGORIES = [
       { k: "视觉语言", v: "高饱和大色块、斜切撞色、胸前矩形贴片" },
       { k: "功能渊源", v: "1955 phenix 尼龙雪服、1979 Gore-Tex、1980s 荧光面料" },
       { k: "代表系列", v: "phenix FORMULA、ellesse 80s 雪服、Bogner Formula W" },
-      { k: "当代延续", v: "Perfect Moment × Alpine F1 Race Track Ski Suit" }
+      { k: "当代延续", v: "Perfect Moment × BWT Alpine F1 胶囊滑雪系列（2025）" }
     ],
     sections: [
       {
         h: "两条曲线，同一套语法",
-        p: "高山滑雪速降与方程式赛车都追求「贴身、低阻、高识别度」。1952 年，Maria Bogner 推出 Helanca 弹力紧身滑雪裤，同年 Colmar 为 Zeno Colò 缝制紧身赛服助其夺得奥斯陆冬奥速降金牌；这与赛车手需要连体服减少摩擦与卷入风险的逻辑如出一辙。1970 年代成套滑雪服与连体雪服大规模普及，1980 年代则迎来荧光色、色块拼接与胸前 sponsor 式矩形贴片的黄金期。"
+        p: "高山滑雪速降与方程式赛车都追求「贴身、低阻、高识别度」。1948 年 Maria Bogner 推出踩脚弹力楔形滑雪裤，「Bogners」一词甚至被收入美国词典、成为滑雪裤的代名词；1952 年 Colmar 为 Zeno Colò 缝制紧身赛服助其夺得奥斯陆冬奥速降金牌。这与赛车手需要连体服减少摩擦与卷入风险的逻辑如出一辙。1970 年代成套与连体滑雪服普及，1980 年代则迎来荧光色、色块拼接与胸前 sponsor 式矩形贴片的黄金期。"
       },
       {
         h: "phenix FORMULA：把「竞速」写进名字",
@@ -126,11 +126,11 @@ const CATEGORIES = [
       },
       {
         h: "从 ellesse 到 F1 联名：运动时尚的双向奔赴",
-        p: "意大利 ellesse 在 1970 年代凭 Jet Ski Pants 与外露 logo 改写滑雪服审美，把雪道造型带进米兰、巴黎街头；Bogner 的 Formula W 与 80 年代 Total Look 则用色块和连体廓形定义了「雪场霓虹」。进入 2020 年代，Perfect Moment 与 Alpine F1 车队联名推出 Race Track Ski Suit，以液态蓝、竞速粉与空气动力条纹直接复刻 F1 赛服轮廓，并加入 RECCO® 雪崩救援技术——这条跨越四十年的设计血脉至今仍在生长。"
+        p: "意大利 ellesse 在 1970 年代凭 Jet Ski Pants 与外露 logo 改写滑雪服审美，把雪道造型带进米兰、巴黎街头；Bogner 1971 年的 Formula W 彩色 W 条纹与 1975 年首创的连体滑雪服，则早一步把「整体外观」和竞速色块带入雪场。进入 2020 年代，Perfect Moment 与 BWT Alpine F1 车队于 2025 年推出 20 件单品的胶囊滑雪系列，以赛车色彩与空气动力学工程元素复刻 F1 赛服轮廓，并配备 RECCO® 雪崩救援技术——这条跨越半个世纪的设计血脉至今仍在生长。"
       }
     ],
     highlights: [
-      "1952 Colmar Colò 紧身赛服 / Maria Bogner 弹力雪裤",
+      "1948 Maria Bogner 弹力滑雪裤 / 1952 Colmar Colò 紧身赛服",
       "1970s–80s 连体雪服与荧光大色块成为时代符号",
       "phenix FORMULA 与 ellesse 定义「竞速雪服」美学",
       "2020s F1 车队 × 滑雪品牌联名让跨界成为常态"
@@ -296,33 +296,156 @@ const BRANDS = [
       { y: "1990s", t: "黑银拼色滑雪套装成为复古经典" }
     ],
     signature: ["90s 黑银滑雪套装", "1972 跳台滑雪鞋", "速滑竞速服", "ASICS SKI 中古线"]
+  },
+  {
+    id: "alpinestars",
+    name: "Alpinestars",
+    cn: "阿尔派星",
+    country: "意大利",
+    founded: "1963",
+    field: "F1 / MotoGP 专业赛服与气囊",
+    mark: "AS",
+    color: "#c8102e",
+    tagline: "雪山脚下的皮革工坊，同时征服了 F1 座舱与 MotoGP 弯道",
+    summary: "Sante Mazzarolo 1963 年创立于意大利 Asolo，以越野靴起家，1990 年代进入 F1，2009 年将 Tech-Air® 气囊带入 MotoGP，是少数同时深度参与两轮与四轮顶级赛事的装备制造商。",
+    story: [
+      "1963 年，拥有三代皮革手艺的 Sante Mazzarolo 在意大利北部小镇 Asolo 创立 Alpinestars，品牌名取自阿尔卑斯山间常见的雪绒花（Stella Alpina）。1965 年推出首款专用越野摩托靴，1973 年 Roger De Coster 穿着它拿下世界越野锦标赛冠军，1978 年 Kenny Roberts 则成为品牌首位 500cc 世界冠军车手。",
+      "1990 年代初，Alpinestars 开始为 F1 与 IndyCar 车手开发赛车鞋，2000 年正式成立汽车赛服部门；2005 与 2006 年，Fernando Alonso 身着全套 Alpinestars 装备连续夺得 F1 世界冠军。两轮线上，1995 年推出首条皮革骑行服，1999 年投入公路赛连体皮衣研发，2006 年 Nicky Hayden 穿着它赢得 MotoGP 总冠军，2012 年更包揽 MotoGP / Moto2 / Moto3 三个级别总冠军。",
+      "2000 年启动电子气囊研发，2009 年 Tech-Air® 正式登陆 MotoGP，如今已成为 MotoGP、达喀尔等赛事的主流防护系统。品牌还设有 RSRV 与 lifestyle 支线，把赛道防护美学带向街头——「Race on Sunday, Innovate on Monday」是它沿用至今的口号。"
+    ],
+    milestones: [
+      { y: "1963", t: "Sante Mazzarolo 于 Asolo 创立 Alpinestars" },
+      { y: "1965", t: "首款专用越野摩托靴" },
+      { y: "1973", t: "Roger De Coster 带来首个世界越野冠军" },
+      { y: "1978", t: "Kenny Roberts 夺得首个 500cc 世界冠军" },
+      { y: "1995", t: "推出首条皮革骑行服与手套" },
+      { y: "2000", t: "成立汽车赛服部门，启动电子气囊研发" },
+      { y: "2005–06", t: "Fernando Alonso 穿全套装备连夺 F1 世界冠军" },
+      { y: "2009", t: "Tech-Air® 气囊系统登陆 MotoGP" }
+    ],
+    signature: ["Tech-Air® 电子气囊", "F1 Nomex 防火赛服", "MotoGP 袋鼠皮连体服", "RSRV 生活方式支线"]
+  },
+  {
+    id: "dainese",
+    name: "DAINESE",
+    cn: "丹尼斯",
+    country: "意大利",
+    founded: "1972",
+    field: "摩托车连体皮衣 / 护具与气囊",
+    mark: "DA",
+    color: "#1a1a1a",
+    tagline: "从彩色皮衣到 D-air®，把「安全」做成一门设计学科",
+    summary: "Lino Dainese 1972 年创立于维琴察 Molvena，1975 年为 Giacomo Agostini 打造首件技术赛车服，1979 年做出史上第一块背护板，并以 D-air® 气囊重塑赛道防护。",
+    story: [
+      "1972 年，24 岁的摩托车爱好者 Lino Dainese 在维琴察 Molvena 创立公司，第一件产品只是给自己做的一条越野皮裤。他结合了 Arzignano 的鞣革传统与 Marostica / Molvena 的制衣工艺，1974 年在米兰展厅推出打破「黑色统治」的彩色骑行服——既提高可见度，也为赞助商贴片留出空间。",
+      "1975 年，Lino 为 15 次世界冠军 Giacomo Agostini 设计首件技术赛车服，人体工学剪裁、加厚皮革与鲜明图形开启了 Dainese 的冠军时代；1979 年与 Barry Sheene 合作、由 Marc Sadler 设计出史上第一块背部护板。1999 年，T-Age 皮革连体服成为唯一获得意大利 Compasso d'Oro（金圆规奖）的骑行服。",
+      "D-air® 的起点是 1995 年 Lino 在餐巾纸上的草图：2000 年在慕尼黑 Intermot 展示原型，2007 年瓦伦西亚大奖赛首次实战触发，2011 年面向公众发售。2007 年 Dainese 收购头盔品牌 AGV，2015 年又收购滑雪与骑行护具品牌 POC，把防护技术从赛道延伸到高山滑雪、帆船乃至宇航员训练。"
+    ],
+    milestones: [
+      { y: "1972", t: "Lino Dainese 在 Molvena 创立，首作为越野皮裤" },
+      { y: "1974", t: "彩色骑行服亮相米兰，改变黑色一统天下" },
+      { y: "1975", t: "为 Giacomo Agostini 打造首件技术赛车服" },
+      { y: "1979", t: "与 Barry Sheene 合作推出史上首块背护板" },
+      { y: "1999", t: "T-Age 连体服获 Compasso d'Oro 金圆规奖" },
+      { y: "2000 / 2007", t: "D-air® 原型发布，并在瓦伦西亚实战触发" },
+      { y: "2011", t: "D-air® racing 面向公众发售" },
+      { y: "2018", t: "FIM 强制 MotoGP 赛车服配备气囊" }
+    ],
+    signature: ["D-air® 电子气囊", "1975 Agostini 技术赛服", "T-Age 金圆规奖连体服", "首块背护板（1979）"]
+  },
+  {
+    id: "schott",
+    name: "Schott NYC",
+    cn: "肖特",
+    country: "美国",
+    founded: "1913",
+    field: "机车皮衣 / 美式外穿文化",
+    mark: "SC",
+    color: "#8a6a3b",
+    tagline: "一块 5.5 美元的皮革，缝出了二十世纪的反叛轮廓",
+    summary: "Irving 与 Jack Schott 1913 年创立于纽约下东区，1928 年做出第一件 Perfecto® 现代机车皮衣，1953 年随《飞车党》成为全球反叛文化的制服。",
+    story: [
+      "1913 年，俄国移民之子 Irving 与 Jack Schott 兄弟在纽约下东区创立 Schott Bros.，最初为劳工与飞行员制作耐用外套；1925 年，他们成为业内最早把拉链缝上夹克的制造商之一。1928 年，Irving 为长岛 Harley-Davidson 经销商 Beck 设计了一件厚重皮革、不对称斜拉链、防风挡片的机车夹克，售价 5.50 美元，并以自己最爱抽的雪茄命名为 Perfecto®。",
+      "1940 年代，工厂转而全力为美军生产羊皮飞行夹克，机车夹克一度停产；战后复产，衍生出 613「一星」、618、118 等型号。按 Schott 现行编号规则，首位数字 1 / 5 代表牛皮，6 代表 steerhide 阉牛皮，后缀 HH 才是马皮——因此经典 618 是 steerhide，618HH 才是马皮版本。",
+      "1953 年，马龙·白兰度在《飞车党》中穿着 Perfecto® 出现在银幕上，随后詹姆斯·迪恩又让这件夹克与青少年反叛绑定，甚至一度被美国多所学校禁止。朋克、摇滚与街头文化接力把它推向全球，2003 年 Schott 推出 1928 原版 D-pocket 复刻纪念 75 周年，2028 年将迎来 Perfecto® 诞生一百周年。"
+    ],
+    milestones: [
+      { y: "1913", t: "Irving 与 Jack Schott 在纽约下东区创立" },
+      { y: "1925", t: "业内率先将拉链用于夹克" },
+      { y: "1928", t: "Irving 设计首件 Perfecto® 机车皮衣（售价 $5.50）" },
+      { y: "1941", t: "转产美军飞行夹克，民用皮衣暂停" },
+      { y: "1953", t: "《飞车党》上映，Perfecto® 成为反叛图腾" },
+      { y: "2003", t: "推出 1928 原版 D-pocket 75 周年复刻" },
+      { y: "2028", t: "Perfecto® 诞生 100 周年" }
+    ],
+    signature: ["Perfecto® 613 One Star", "Perfecto® 618 / 618HH", "Perfecto® 118 牛皮版", "D-pocket 与不对称斜拉链"]
+  },
+  {
+    id: "bogner",
+    name: "BOGNER",
+    cn: "博格纳",
+    country: "德国",
+    founded: "1932",
+    field: "高山滑雪服 / 竞速雪服与滑雪时尚",
+    mark: "BG",
+    color: "#c2202e",
+    tagline: "Formula W 的 W 条纹与 1975 连体雪服，把雪道变成秀场",
+    summary: "Willy Bogner Sr. 与 Maria Bogner 1932 年创立于慕尼黑，1948 年发明弹力滑雪裤、1971 年推出 Formula W、1975 年首创连体滑雪服，是「Alpine Luxury」与竞速美学的源头之一。",
+    story: [
+      "1932 年，跳台滑雪运动员 Willy Bogner Sr. 与先锋设计师 Maria Bogner 在慕尼黑创立 BOGNER。1948 年，Maria 推出踩脚弹力楔形滑雪裤，「Bogners」被收入美国词典，成为滑雪裤的同义词；1952 年起 BOGNER 连续七十余年担任德国国家滑雪队官方装备伙伴，1955 年独创的「B」字拉链头至今仍是品牌标志。",
+      "1971 年，第二代 Willy Bogner Jr. 在慕尼黑 ISPO 展出 Formula W 系列：W 既致敬父亲 Willy，也是倒写的 M（山峰）以致敬母亲 Maria，创新尼龙、运动剪裁与醒目彩色 W 条纹此后沿用半个世纪。1975 年，他进一步首创连体滑雪服，提出把滑雪服与滑雪板视作整体的「Total Look」理念，与同期 F1 赛车服的连体语法遥相呼应。",
+      "Willy Bogner Jr. 还以滑雪摄影师与动作指导身份四次参与 007 系列电影，1986 年自导自演的《冰与火》（Fire and Ice）成为影史经典滑雪影像；1992 年阿尔贝维尔冬奥会起，德国队服上的 BOGNER 火焰纹成为另一标志性符号。2022 年品牌 90 周年之际推出 007 联名系列。"
+    ],
+    milestones: [
+      { y: "1932", t: "Willy Bogner Sr. 与 Maria 在慕尼黑创立" },
+      { y: "1948", t: "Maria 发明踩脚弹力滑雪裤「Bogners」" },
+      { y: "1952", t: "开始长期赞助德国国家滑雪队" },
+      { y: "1955", t: "独创 B 字拉链头" },
+      { y: "1971", t: "Willy Bogner Jr. 推出 Formula W 系列" },
+      { y: "1975", t: "首创连体滑雪服与「整体外观」理念" },
+      { y: "1986", t: "运动电影《冰与火》上映" },
+      { y: "1992", t: "德国队服启用标志性火焰纹" }
+    ],
+    signature: ["Formula W 彩色 W 条纹", "1975 连体滑雪服", "B 字拉链头", "DSV 德国队服与火焰纹"]
   }
 ];
 
 /* ===== 延伸品牌（谱系补充） ===== */
 const MORE_BRANDS = [
-  { name: "Alpinestars", year: "1963", country: "意大利", note: "Sante Mazzarolo 创立于 Asolo，名称取自阿尔卑斯雪绒花；1965 年首款摩托靴，1990 年代进入 F1，现为迈凯伦、哈斯等车队装备伙伴，并设 RSRV 时尚支线。" },
-  { name: "Dainese", year: "1972", country: "意大利", note: "赛道连体皮衣与背部驼峰的推动者，D-Air® 电子气囊先在 MotoGP 普及，2018 年起成为赛事强制配置。" },
-  { name: "Schott NYC", year: "1913", country: "美国", note: "Perfecto 618（马皮）/118（牛皮）的创造者，1953 年随《飞车党》成为机车皮衣的文化图腾。" },
-  { name: "Lewis Leathers", year: "1892", country: "英国", note: "从马车防护服转向摩托装备，Lightning 闪电裤与厚马皮夹克定义了英伦 Café Racer 与朋克造型。" },
-  { name: "Colmar", year: "1923", country: "意大利", note: "Irma Colombo 为 Zeno Colò 缝制的 Colò 紧身赛服，助其在 1952 奥斯陆冬奥夺得速降金牌。" },
-  { name: "Bogner", year: "1932", country: "德国", note: "Maria Bogner 的 Helanca 弹力雪裤与 Willy Bogner Jr. 的 Formula W 色块，连接了雪道与赛车服美学。" }
+  { name: "Lewis Leathers", year: "1892", country: "英国", note: "英国最古老的机车皮衣品牌，前身 D. Lewis 从男装与飞行服转向摩托装备；1958 年推出 Lightning No.391，成为 Café Racer、Rockers 与朋克乐队的共同制服，2012 年起与 Comme des Garçons 的涂鸦标语联名轰动时装圈。" },
+  { name: "Colmar", year: "1923", country: "意大利", note: "Irma Colombo 为 Zeno Colò 缝制的 Colò 紧身赛服，助其在 1952 奥斯陆冬奥夺得速降金牌，是竞速雪服史上第一件标志性紧身赛服。" },
+  { name: "Sparco", year: "1977", country: "意大利", note: "由 E. Glorioso 与 A. Parisi 创立于都灵，以防火赛车服起家，1978 年推出超越当时 FIA 标准的 11 秒防火服；1983 年 Nelson Piquet 穿 Sparco 赛服夺得 F1 世界冠军，2017 年 Prime SP-16 把赛服面料压到 240g/㎡。" },
+  { name: "RS-TAICHI", year: "1975", country: "日本", note: "前铃木/本田厂队车手吉村太一创立于大阪，以「车手视角」开发轻薄 CE 护具与亚洲版型；1988 年 Kevin Schwantz 穿其连体皮衣赢下首个 500cc 分站冠军，2015 年 TECCELL 轻量化护胸与 T.I.P.S. 滑块延续了实用主义基因。" },
+  { name: "Perfect Moment", year: "1984", country: "法国 / 美国", note: "滑雪运动员兼极限运动电影人 Thierry Donard 创立于霞慕尼，2010 年由 Max 与 Jane Gottschalk 重塑；所有雪服标配 RECCO® 救援系统，2025 年与 BWT Alpine F1 推出 20 件胶囊系列，把 F1 涂装带入雪道。" },
+  { name: "PUMA Motorsport", year: "2004", country: "德国", note: "自 2004 年起成为 Scuderia Ferrari F1 车队官方服装伙伴，2025 年迎来合作二十周年，为法拉利车手打造 Nomex 防火赛服，同时把跃马红、白线与复古赛车夹克推向街头。" }
 ];
 
 /* ===== 经典款式档案 ===== */
 const CLASSICS = [
+  { year: "1928", name: "Perfecto® 613 One Star", brand: "Schott NYC", cat: "moto", tag: "第一件机车皮衣", desc: "Irving Schott 为哈雷经销商 Beck 设计的厚皮革斜拉链夹克，售价 5.50 美元，以他最爱的雪茄命名；不对称拉链与 D-pocket 成为此后百年机车皮衣的原型。" },
+  { year: "1948", name: "Bogners 踩脚弹力滑雪裤", brand: "BOGNER", cat: "ski", tag: "词条级符号", desc: "Maria Bogner 发明的踩脚弹力楔形滑雪裤，「Bogners」被收入美国词典，成为滑雪裤的代名词，也把女性设计师的剪裁带入雪场。" },
   { year: "1950", name: "Geoff Duke 连体皮衣", brand: "手工定制", cat: "moto", tag: "结构转折", desc: "曼岛 TT 上首次出现连体摩托车皮衣，解决分体装备在高速摔车时移位的问题，奠定现代竞技皮衣的基本形制。" },
   { year: "1952", name: "Colò 紧身赛服", brand: "Colmar", cat: "ski", tag: "冬奥金牌", desc: "Irma Colombo 为 Zeno Colò 设计的贴合身形速降赛服，助其夺得奥斯陆冬奥会高山速降金牌，是竞速雪服的起点。" },
-  { year: "1953", name: "Perfecto 618", brand: "Schott NYC", cat: "moto", tag: "文化图腾", desc: "马皮斜拉链机车夹克，因马龙·白兰度在《飞车党》中的穿着成为反叛精神的全球符号。" },
+  { year: "1953", name: "Perfecto® 618 与《飞车党》", brand: "Schott NYC", cat: "moto", tag: "文化图腾", desc: "去除肩章的 steerhide 牛皮斜拉链机车夹克，因马龙·白兰度在《飞车党》中的穿着成为反叛精神的全球符号；马皮版本为 618HH。" },
   { year: "1955", name: "首件尼龙滑雪服", brand: "phenix", cat: "ski", tag: "材料革命", desc: "把当时最新的尼龙面料引入滑雪服，轻质、防泼水，开启日本雪服的功能主义时代。" },
+  { year: "1958", name: "Lightning No.391", brand: "Lewis Leathers", cat: "moto", tag: "英伦经典", desc: "以四条侧腰调节带、Clix 主拉链与 Lightning 球链口袋拉链著称，从 Ton-Up Boys 到 The Clash、Sex Pistols，横跨 Café Racer 与朋克年代。" },
+  { year: "1965", name: "RA272 墨西哥站「日之丸」涂装", brand: "Honda", cat: "f1", tag: "F1 首胜", desc: "Richie Ginther 驾驶 RA272 在墨西哥大奖赛为本田赢得 F1 首胜，白底红日圆涂装与同期车手赛服一起成为日本厂队进军世界赛场的视觉宣言。" },
+  { year: "1971", name: "Formula W 滑雪系列", brand: "BOGNER", cat: "ski", tag: "W 条纹诞生", desc: "Willy Bogner Jr. 在慕尼黑 ISPO 推出的创新尼龙竞速系列，彩色 W 条纹既致敬父亲 Willy，也以倒写的 M 致敬母亲 Maria，沿用至今。" },
+  { year: "1975", name: "连体滑雪服 / Total Look", brand: "BOGNER", cat: "ski", tag: "版型首创", desc: "Willy Bogner Jr. 首创连体滑雪服，提出把滑雪服与滑雪板当作整体设计的「整体外观」理念，与 F1 连体赛服共享同一套速度语法。" },
+  { year: "1975", name: "Agostini 技术赛车服", brand: "Dainese", cat: "moto", tag: "冠军起点", desc: "Lino Dainese 为 15 次世界冠军 Giacomo Agostini 打造的首件技术赛车服：改良人体工学、加厚皮革与鲜明图形，开启彩色赛道服时代。" },
   { year: "1970s", name: "Jet Ski Pants", brand: "ellesse", cat: "ski", tag: "雪场时尚", desc: "加厚膝盖、加固缝线的喇叭滑雪裤，搭配外露 logo，成为意大利国家滑雪队与雪场潮流的双重标志。" },
-  { year: "1978", name: "YZR500 Speed Block 涂装", brand: "Yamaha", cat: "moto", tag: "视觉符号", desc: "Kenny Roberts 的 500cc 战车与皮衣把黄黑/白红方块图案推向世界，赛车涂装从此成为骑士身份语言。" },
-  { year: "1979", name: "五层 Nomex 防火赛服", brand: "Niki Lauda / 赛车界", cat: "f1", tag: "安全分水岭", desc: "劳达在 1976 年火灾事故后率先穿着五层芳纶防火服参赛，推动 FIA 建立现代赛车服安全体系。" },
-  { year: "1980s", name: "Formula W / 荧光连体雪服", brand: "Bogner", cat: "ski", tag: "霓虹年代", desc: "大色块、撞色刺绣与连体廓形统治雪场，与同期 F1 赛车服的视觉语言高度同频。" },
+  { year: "1978", name: "YZR500 Speed Block 涂装与皮衣", brand: "Yamaha", cat: "moto", tag: "视觉符号", desc: "Kenny Roberts 的 500cc 战车与连体皮衣把黄黑/白红方块图案推向世界，赛车涂装从此成为骑士身份语言。" },
+  { year: "1979", name: "五层 Nomex 防火赛服", brand: "Niki Lauda / 赛车界", cat: "f1", tag: "安全分水岭", desc: "劳达在 1976 年纽博格林火灾事故后率先穿着五层芳纶防火服参赛，推动 FIA 建立现代赛车服安全体系。" },
+  { year: "1979", name: "首件 Gore-Tex 滑雪服", brand: "phenix", cat: "ski", tag: "防水革命", desc: "率先把 Gore-Tex 防水透湿薄膜用于滑雪服，把高海拔远征装备（1978 Dhaulagiri）积累的经验转化为雪场防护标准。" },
+  { year: "1983", name: "GW SPORT 越野骑行装备", brand: "GW SPORT", cat: "moto", tag: "日系机能", desc: "Goldwin 以越野摩托为核心创立 GW SPORT，把滑雪服的防水透湿、立体剪裁与 C.A.S.E. 理念带进机车服，红标尼龙夹克成为日本复古骑行圈热门藏品。" },
+  { year: "1983", name: "Nelson Piquet 的 Sparco 防火赛服", brand: "Sparco", cat: "f1", tag: "首夺 F1 冠军", desc: "成立仅六年的 Sparco 凭借防火赛车服伴随 Nelson Piquet 夺得 F1 世界冠军，由此确立 F1 与 WRC 防护装备的核心地位。" },
   { year: "1980s–90s", name: "FORMULA 国家队雪服", brand: "phenix", cat: "ski", tag: "竞速技术", desc: "挪威与美国高山滑雪队的 phenix 赛服，把贴身剪裁、分区面料与鲜明色块带进大众雪场。" },
-  { year: "1990s", name: "驼峰连体皮衣", brand: "Dainese", cat: "moto", tag: "空气动力", desc: "背部驼峰整流减少头盔后湍流、减轻颈部压力，成为公路赛连体皮衣的标准配置。" },
+  { year: "1990s", name: "黑银拼色滑雪套装", brand: "ASICS", cat: "ski", tag: "复古中古", desc: "带帽外套配吊带裤的黑银拼色套装，把速滑竞速的流线剪裁与金属感色块结合，成为日本中古雪服市场辨识度极高的「90s ASICS SKI」风格。" },
+  { year: "1999", name: "T-Age 皮革连体服", brand: "Dainese", cat: "moto", tag: "金圆规奖", desc: "首件也是迄今唯一获得意大利 Compasso d'Oro（金圆规奖）的摩托车皮革连体服，以立体剪裁与护具整合重塑舒适性与防护。" },
+  { year: "1990s", name: "驼峰连体皮衣", brand: "Dainese", cat: "moto", tag: "空气动力", desc: "背部驼峰整流减少头盔后湍流、减轻颈部压力，与膝部滑块一起成为公路赛连体皮衣的标准配置。" },
+  { year: "2007–2009", name: "D-air® racing 与 Tech-Air®", brand: "Dainese / Alpinestars", cat: "moto", tag: "气囊实战", desc: "2007 年 D-air® racing 在瓦伦西亚首次自动触发，2009 年 Alpinestars Tech-Air® 登陆 MotoGP；电子传感器与数十毫秒充气把「主动防护」带上赛道。" },
   { year: "2020", name: "FIA 8856-2018 赛服体系", brand: "Alpinestars / Sparco 等", cat: "f1", tag: "法规升级", desc: "700℃ 12 秒耐燃、内衣与头巾纳入认证；格罗斯让巴林站火海逃生验证了整套防火装备的价值。" },
-  { year: "2020s", name: "Race Track Ski Suit", brand: "Perfect Moment × Alpine F1", cat: "ski", tag: "当代跨界", desc: "直接以 F1 车队赛车服为蓝本，液态蓝与竞速粉条纹、连体修身剪裁并加入 RECCO® 救援技术。" }
+  { year: "2025", name: "BWT Alpine F1 胶囊滑雪系列", brand: "Perfect Moment × Alpine F1", cat: "ski", tag: "当代跨界", desc: "围绕法国高山传统与 F1 空气动力学工程推出 20 件单品，把车队竞速色彩、赛车服条纹与 RECCO® 雪崩救援技术带进雪道。" }
 ];
 
 /* ===== 文化史时间线 ===== */
@@ -335,7 +458,7 @@ const TIMELINE = [
   { year: "1976–1979", title: "劳达火灾与 Nomex 时代", tag: "f1", desc: "1976 年纽博格林火灾事故推动芳纶防火服普及，1979 年五层 Nomex 赛服登场，安全防护成为 F1 装备核心。" },
   { year: "1980s", title: "霓虹、色块与赞助贴片", tag: "ski", desc: "F1 赛服与连体雪服共享高饱和荧光色块、斜切拼贴与胸前矩形贴片；phenix FORMULA、Bogner Formula W 与 ellesse 把雪场变成时尚舞台。" },
   { year: "1990s", title: "驼峰、滑块与日本中古黄金期", tag: "moto", desc: "MotoGP 皮衣加入背部驼峰与膝部滑块；ASICS 黑银滑雪服、phenix 与 Goldwin 的 90 年代机能装备成为今日复古收藏热点。" },
-  { year: "1998–2018", title: "气囊进入赛道", tag: "moto", desc: "1998 年首款气囊背心出现，电子传感器与快速充气技术成熟；2018 年 FIM 强制 MotoGP 赛车服配备气囊。" },
+  { year: "1995–2018", title: "气囊进入赛道", tag: "moto", desc: "1995 年 Lino Dainese 画下 D-air® 雏形，2000 年展示原型，2007 年瓦伦西亚首次赛场触发；2009 年 Alpinestars Tech-Air® 登陆 MotoGP；2018 年 FIM 强制 MotoGP 赛车服配备气囊。" },
   { year: "2020s", title: "跨界与体系化", tag: "f1", desc: "FIA 8856-2018 提升防火标准；Alpinestars RSRV、F1 × 时装联名、Perfect Moment × Alpine F1 让赛车服语言彻底进入日常与雪场。" }
 ];
 
@@ -391,7 +514,7 @@ const ESSAYS = [
     content: `
       <p>Café Racer 诞生于 1950 年代伦敦的 Ace Café 与 Busy Bee Café。年轻人把 Triumph、Norton、BSA 拆到只剩骨架，换上分离低把手、细长油箱与单人座垫，为的是在点唱机放完一首歌之前冲到下一个路口再折返。速度是仪式，皮衣是入场券。</p>
       <h2>英伦剪裁与美式厚重</h2>
-      <p>英式 Café Racer 偏向修身短款：Lewis Leathers 用厚马皮与 Lightning 闪电裤塑造利落线条，Aero Leather 的 Cafe Racer 款以直立翻领、紧袖口方便趴低骑行。美式传统则更厚重，Schott Perfecto 的宽翻领、斜拉链与沉甸甸的 Talon 五金，在 1953 年《飞车党》之后成了全球反叛青年共同的符号。</p>
+      <p>英式 Café Racer 偏向修身短款：Lewis Leathers 用厚皮革与 1958 年的 Lightning No.391 夹克塑造利落线条，Aero Leather 的 Cafe Racer 款以直立翻领、紧袖口方便趴低骑行。美式传统则更厚重，Schott Perfecto 的宽翻领、斜拉链与沉甸甸的 Talon 五金，在 1953 年《飞车党》之后成了全球反叛青年共同的符号。</p>
       <h2>从摇滚到日常</h2>
       <p>1960 年代 Mods 与 Rocker 的街头冲突、1970 年代 Ramones 的皮衣制服、1980 年代《终结者》的墨镜皮衣，一步步把机车皮衣从「骑车穿的东西」变成「表达态度的东西」。马皮随穿着产生的褶皱与光泽（patina），甚至被视作个人履历的一部分。</p>
       <h2>当街头风格回流向赛道</h2>
