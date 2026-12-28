@@ -249,6 +249,46 @@ main { flex: 1; padding-top: 32px; padding-bottom: 80px; }
 .classic-info h3 { font-size: 15.5px; margin: 0 0 4px; }
 .classic-info p { margin: 0; font-size: 13.5px; color: var(--text-soft); }
 .classic-meta { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; }
+.classic-gallery {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 8px;
+}
+.classic-gallery img {
+  width: 100%;
+  height: 320px;
+  object-fit: contain;
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  background: var(--bg-soft);
+}
+.article-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 26px 0 30px;
+}
+.article-gallery img {
+  width: 100%;
+  height: 440px;
+  object-fit: contain;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--bg-soft);
+}
+.article-gallery figcaption {
+  grid-column: 1 / -1;
+  font-size: 12px;
+  color: var(--text-muted);
+  text-align: center;
+}
+@media (max-width: 680px) {
+  .classic-gallery, .article-gallery { grid-template-columns: 1fr; }
+  .classic-gallery img { height: 300px; }
+  .article-gallery img { height: 390px; }
+}
 
 /* 时间线 */
 .timeline { position: relative; padding-left: 26px; }

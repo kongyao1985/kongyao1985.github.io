@@ -80,9 +80,14 @@
   }
 
   function classicItem(item) {
+    const gallery = item.images && item.images.length
+      ? '<div class="classic-gallery">' + item.images.map(function (src, index) {
+          return '<img src="' + esc(src) + '" alt="' + esc(item.name) + ' 藏品图 ' + (index + 1) + '" loading="lazy">';
+        }).join("") + '</div>'
+      : '';
     return '<article class="classic-item"><div class="classic-year">' + esc(item.year) + '</div>' +
       '<div class="classic-info"><h3>' + esc(item.name) + '</h3><p>' + esc(item.desc) + '</p></div>' +
-      '<div class="classic-meta">' + tagsHtml([item.brand, item.tag], true) + '</div></article>';
+      '<div class="classic-meta">' + tagsHtml([item.brand, item.tag], true) + '</div>' + gallery + '</article>';
   }
 
   function essayCard(e) {
@@ -199,9 +204,9 @@
         <div class="panel-header">
           <span class="panel-kicker">MANUFACTURERS · ${BRANDS.length} CORE ARCHIVES</span>
           <h1>厂牌档案</h1>
-          <p>从日本滑雪与骑行机能，到意大利皮革工艺、美式机车文化与工厂车队涂装——十家核心厂牌的完整档案，另附六家延伸谱系。</p>
+          <p>从日本滑雪与骑行机能，到意大利皮革工艺、美式机车文化与工厂车队涂装——十家核心厂牌的完整档案，另附 ${MORE_BRANDS.length} 家延伸谱系。</p>
         </div>
-        <div class="notice"><strong>名称小注：</strong>常见名录里写作「WGsport」的，通常是日本 Goldwin 旗下的 <strong>GW SPORT</strong>（现 GOLDWIN MOTORCYCLE）；而「ascia」在本站按品类语境对应为 <strong>ASICS 亚瑟士</strong>。两处均已在档案中说明。</div>
+        <div class="notice"><strong>名称小注：</strong>常见名录里写作「WGsport」的，通常是日本 Goldwin 旗下的 <strong>GW SPORT</strong>（现 GOLDWIN MOTORCYCLE）；而「ascia」在本站按品类语境对应为 <strong>ASICS 亚瑟士</strong>。<strong>Marlboro Yamaha</strong> 则作为赛事赞助文化档案收录，用于解读 1980–90 年代红白涂装与机车服贴片美学，不代表任何产品推广。两处品牌名称与相关文化背景均已在档案中说明。</div>
         <div class="brand-grid" style="margin-top:24px">${BRANDS.map(brandCard).join("")}</div>
       </div>
       <section class="section">

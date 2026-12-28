@@ -204,10 +204,11 @@ const BRANDS = [
     mark: "YA",
     color: "#2b5fa8",
     tagline: "音叉与速度方块：把涂装变成机车服的通用语",
-    summary: "从 1958 年 Catalina GP 到 1961 年首登世界 GP，再到影响整个赛车服视觉的「speed block」方块涂装，雅马哈把工厂赛车的配色写进了骑士文化。",
+    summary: "从 1958 年 Catalina GP 到 1978 年 Speed Block，再到 1980 年代 Marlboro Yamaha 的红白厂队涂装，雅马哈把工厂赛车的配色写进了骑士文化，也塑造了连体皮衣最经典的两种视觉谱系。",
     story: [
       "雅马哈发动机株式会社成立于 1955 年，1958 年以 YD Racer 参加美国 Catalina GP，以实战打开北美市场；1961 年首次进入世界摩托车锦标赛，此后在 125cc 与 250cc 级别拿下五次车手与制造商冠军。",
-      "真正让雅马哈成为视觉符号的，是「方块涂装」的演化：1970 年代初，美国雅马哈（YIC）为在欧美品牌环伺中突出辨识度，给赛车用上黄底黑块、形似链条的 chain block；1978 年，厂队把这一图案与日本传统的白底红线融合，配合 Kenny Roberts 的 YZR500 征战 500cc 赛场，演变成后来家喻户晓的 speed block 速度方块。",
+      "真正让雅马哈成为视觉符号的，是「方块涂装」的演化：1970 年代初，美国雅马哈（YIC）为在欧美品牌环伺中突出辨识度，给赛车用上黄底黑块、形似链条的 chain block；1978 年，厂队把这一图案与日本传统的白底红线融合，配合 Kenny Roberts 的 YZR500 征战 500cc 赛场，演变成后来家喻户晓的 speed block 速度方块。Roberts 在 1978–1980 年实现 500cc 三连冠，黄黑 Chain Block 与白红 Speed Block 也随之成为雅马哈赛车、皮衣与车队夹克上最醒目的身份标记。",
+      "1980 年代，烟草赞助深度参与世界摩托车锦标赛，Yamaha 车队又出现以红白为主、搭配 Marlboro 视觉识别的厂队涂装。Eddie Lawson 在 1984、1986、1988 年驾驶 Yamaha 赛车夺得 500cc 世界冠军；Wayne Rainey 则延续了 1990–1992 年的王朝。对应的连体皮衣与队服把主赞助商色块、车队徽标和车手号码组织成严密的胸前阵列，成为今天 Vintage 机车服收藏中最具时代感的一类标本。",
       "2005 年雅马哈 50 周年，YZR-M1 用黄黑与白红两套纪念速度方块涂装致敬历史。车手皮衣、车队夹克与粉丝装备随之沿用同一套色块逻辑——这是「赛车涂装怎样变成机车服设计语言」最清晰的案例之一。"
     ],
     milestones: [
@@ -216,9 +217,13 @@ const BRANDS = [
       { y: "1961", t: "首登世界 GP（RD48 / RA41）" },
       { y: "1973", t: "重返 GP，征战 500cc" },
       { y: "1978", t: "Kenny Roberts 与 chain block → speed block 定型" },
+      { y: "1978–80", t: "Kenny Roberts 实现 500cc 三连冠" },
+      { y: "1983", t: "YZR500 采用 Deltabox 车架，开启新一代厂队赛车" },
+      { y: "1984 / 1986 / 1988", t: "Eddie Lawson 三夺 500cc 世界冠军" },
+      { y: "1990–92", t: "Wayne Rainey 实现 500cc 三连冠" },
       { y: "2005", t: "50 周年纪念速度方块涂装" }
     ],
-    signature: ["Speed Block 速度方块", "YZR500 / YZR-M1", "黄黑与白红车队配色", "Kenny Roberts 时代皮衣"]
+    signature: ["Speed Block 速度方块", "Chain Block 黄黑涂装", "Marlboro Yamaha 红白厂队服", "YZR500 / YZR-M1", "Kenny Roberts 与 Eddie Lawson 时代皮衣"]
   },
   {
     id: "honda",
@@ -417,6 +422,7 @@ const MORE_BRANDS = [
   { name: "Sparco", year: "1977", country: "意大利", note: "由 E. Glorioso 与 A. Parisi 创立于都灵，以防火赛车服起家，1978 年推出超越当时 FIA 标准的 11 秒防火服；1983 年 Nelson Piquet 穿 Sparco 赛服夺得 F1 世界冠军，2017 年 Prime SP-16 把赛服面料压到 240g/㎡。" },
   { name: "RS-TAICHI", year: "1975", country: "日本", note: "前铃木/本田厂队车手吉村太一创立于大阪，以「车手视角」开发轻薄 CE 护具与亚洲版型；1988 年 Kevin Schwantz 穿其连体皮衣赢下首个 500cc 分站冠军，2015 年 TECCELL 轻量化护胸与 T.I.P.S. 滑块延续了实用主义基因。" },
   { name: "Perfect Moment", year: "1984", country: "法国 / 美国", note: "滑雪运动员兼极限运动电影人 Thierry Donard 创立于霞慕尼，2010 年由 Max 与 Jane Gottschalk 重塑；所有雪服标配 RECCO® 救援系统，2025 年与 BWT Alpine F1 推出 20 件胶囊系列，把 F1 涂装带入雪道。" },
+  { name: "Marlboro Yamaha", year: "1980s–1990s", country: "赞助文化 / 日本厂队", note: "Marlboro 并非服装制造商，而是 1980–90 年代世界摩托车锦标赛最重要的赞助商之一。其与 Yamaha 厂队合作形成的红白涂装、弧形视觉符号与胸前贴片阵列，深刻影响了连体皮衣、车队夹克与复古骑行服设计。本站将其作为赛事赞助文化档案收录，不代表任何烟草产品推广。" },
   { name: "PUMA Motorsport", year: "2004", country: "德国", note: "自 2004 年起成为 Scuderia Ferrari F1 车队官方服装伙伴，2025 年迎来合作二十周年，为法拉利车手打造 Nomex 防火赛服，同时把跃马红、白线与复古赛车夹克推向街头。" }
 ];
 
@@ -434,12 +440,16 @@ const CLASSICS = [
   { year: "1975", name: "连体滑雪服 / Total Look", brand: "BOGNER", cat: "ski", tag: "版型首创", desc: "Willy Bogner Jr. 首创连体滑雪服，提出把滑雪服与滑雪板当作整体设计的「整体外观」理念，与 F1 连体赛服共享同一套速度语法。" },
   { year: "1975", name: "Agostini 技术赛车服", brand: "Dainese", cat: "moto", tag: "冠军起点", desc: "Lino Dainese 为 15 次世界冠军 Giacomo Agostini 打造的首件技术赛车服：改良人体工学、加厚皮革与鲜明图形，开启彩色赛道服时代。" },
   { year: "1970s", name: "Jet Ski Pants", brand: "ellesse", cat: "ski", tag: "雪场时尚", desc: "加厚膝盖、加固缝线的喇叭滑雪裤，搭配外露 logo，成为意大利国家滑雪队与雪场潮流的双重标志。" },
-  { year: "1978", name: "YZR500 Speed Block 涂装与皮衣", brand: "Yamaha", cat: "moto", tag: "视觉符号", desc: "Kenny Roberts 的 500cc 战车与连体皮衣把黄黑/白红方块图案推向世界，赛车涂装从此成为骑士身份语言。" },
+  { year: "1978", name: "YZR500 Speed Block 涂装与皮衣", brand: "Yamaha", cat: "moto", tag: "视觉符号", desc: "Kenny Roberts 的 500cc 战车与连体皮衣把黄黑 Chain Block、白红 Speed Block 推向世界；他随后完成 1978–1980 年三连冠，让这套几何涂装成为雅马哈骑士的共同身份语言。" },
+  { year: "1984", name: "Eddie Lawson 的 Marlboro Yamaha 厂队皮衣", brand: "Yamaha", cat: "moto", tag: "红白年代", desc: "Eddie Lawson 驾驶 Yamaha YZR500 夺得 500cc 世界冠军时期的代表性红白厂队涂装。连体皮衣以主赞助商色块、胸前贴片阵列与车队徽标组织视觉，是 1980 年代烟草赞助黄金期最具辨识度的机车服样式之一。" },
+  { year: "1988", name: "Eddie Lawson 三冠王赛季队服", brand: "Yamaha", cat: "moto", tag: "冠军标本", desc: "Lawson 在 1984、1986、1988 年三夺 500cc 世界冠军；这一时期的 Yamaha 队服延续红白主色与赞助贴片布局，和 Speed Block 皮衣共同构成雅马哈 Vintage 赛道服的两大收藏方向。" },
+  { year: "1990–92", name: "Wayne Rainey 的 Marlboro Yamaha 连体皮衣", brand: "Yamaha", cat: "moto", tag: "三连冠", desc: "Wayne Rainey 连续三年统治 500cc 赛场，红白 Yamaha 赛车与连体皮衣上的号码、色块和徽标排布，把 1990 年代初的赛事视觉推向高饱和、强秩序的巅峰。" },
   { year: "1979", name: "五层 Nomex 防火赛服", brand: "Niki Lauda / 赛车界", cat: "f1", tag: "安全分水岭", desc: "劳达在 1976 年纽博格林火灾事故后率先穿着五层芳纶防火服参赛，推动 FIA 建立现代赛车服安全体系。" },
   { year: "1979", name: "首件 Gore-Tex 滑雪服", brand: "phenix", cat: "ski", tag: "防水革命", desc: "率先把 Gore-Tex 防水透湿薄膜用于滑雪服，把高海拔远征装备（1978 Dhaulagiri）积累的经验转化为雪场防护标准。" },
   { year: "1983", name: "GW SPORT 越野骑行装备", brand: "GW SPORT", cat: "moto", tag: "日系机能", desc: "Goldwin 以越野摩托为核心创立 GW SPORT，把滑雪服的防水透湿、立体剪裁与 C.A.S.E. 理念带进机车服，红标尼龙夹克成为日本复古骑行圈热门藏品。" },
   { year: "1983", name: "Nelson Piquet 的 Sparco 防火赛服", brand: "Sparco", cat: "f1", tag: "首夺 F1 冠军", desc: "成立仅六年的 Sparco 凭借防火赛车服伴随 Nelson Piquet 夺得 F1 世界冠军，由此确立 F1 与 WRC 防护装备的核心地位。" },
   { year: "1980s–90s", name: "FORMULA 国家队雪服", brand: "phenix", cat: "ski", tag: "竞速技术", desc: "挪威与美国高山滑雪队的 phenix 赛服，把贴身剪裁、分区面料与鲜明色块带进大众雪场。" },
+  { year: "1990s", name: "LINE300 Jean Alesi F1 联名滑雪服", brand: "phenix", cat: "ski", tag: "日本制 · 藏品档案", desc: "日本老牌 PHENIX 的 Vintage 90s LINE300 赛车线联名雪服，以传奇法国 F1 车手 Jean Alesi 让·阿莱西为主题。短款 bomber 竞速版型、立领防风、下摆松紧收腰；LINE300 专属拉头带环形大拉环，PHENIX 刻印长方形拉片与原配赛车风徽章布标保存完整，是 F1 赛车服美学进入 90 年代雪场的直接标本。", images: ["assets/img/phenix-line300-jean-alesi-detail-01.jpg", "assets/img/phenix-line300-jean-alesi-detail-02.jpg"] },
   { year: "1990s", name: "黑银拼色滑雪套装", brand: "ASICS", cat: "ski", tag: "复古中古", desc: "带帽外套配吊带裤的黑银拼色套装，把速滑竞速的流线剪裁与金属感色块结合，成为日本中古雪服市场辨识度极高的「90s ASICS SKI」风格。" },
   { year: "1999", name: "T-Age 皮革连体服", brand: "Dainese", cat: "moto", tag: "金圆规奖", desc: "首件也是迄今唯一获得意大利 Compasso d'Oro（金圆规奖）的摩托车皮革连体服，以立体剪裁与护具整合重塑舒适性与防护。" },
   { year: "1990s", name: "驼峰连体皮衣", brand: "Dainese", cat: "moto", tag: "空气动力", desc: "背部驼峰整流减少头盔后湍流、减轻颈部压力，与膝部滑块一起成为公路赛连体皮衣的标准配置。" },
@@ -464,6 +474,56 @@ const TIMELINE = [
 
 /* ===== 文化专栏 ===== */
 const ESSAYS = [
+  {
+    id: "phenix-line300-jean-alesi",
+    title: "Vintage 90s PHENIX LINE300：让·阿莱西的 F1 赛车线雪服",
+    subtitle: "日本制、环形拉头与短款 bomber 竞速版型",
+    date: "2026-12-28",
+    readTime: "5 分钟",
+    tags: ["phenix", "Vintage 90s", "Jean Alesi", "滑雪服"],
+    excerpt: "一件带着 Jean Alesi 让·阿莱西标识、LINE300 专属拉头与巴西徽章的日本制 PHENIX 雪服，把 1990 年代 F1 赛车线的色彩、贴片和竞速剪裁完整地留在了布料上。",
+    content: `
+      <p>这件 <strong>PHENIX LINE300 Jean Alesi F1 联名滑雪服</strong>，是日本老牌 PHENIX 菲尼克斯在 Vintage 90s 时期留下的赛车线标本。按藏品本体标签与现有描述，它对应传奇法国 F1 车手 <strong>Jean Alesi（让·阿莱西）</strong>的赛车线联名系列：阿莱西在 1990 年代效力法拉利，并于 1995 年加拿大站赢得个人首场 F1 分站冠军，是那一代车迷最鲜明的红色记忆之一。</p>
+      <figure class="article-gallery">
+        <img src="assets/img/phenix-line300-jean-alesi-detail-01.jpg" alt="PHENIX LINE300 Jean Alesi 雪服正面细节">
+        <img src="assets/img/phenix-line300-jean-alesi-detail-02.jpg" alt="PHENIX LINE300 Jean Alesi 雪服拉头、徽章与配色细节">
+        <figcaption>藏品图：PHENIX LINE300 Jean Alesi 赛车线雪服，日本制，Vintage 90s。</figcaption>
+      </figure>
+      <h2>为什么它像一件 F1 赛车服？</h2>
+      <p>整件衣服最醒目的不是某个大 logo，而是一套完整的<strong>竞速配色系统</strong>：白、蓝、红、粉与黄被切成大块斜向色面，左胸、肩部与袖口排列着 PHENIX、LINE300、车手名与赛车风徽章布标。它们的作用与 F1 连体赛服上的赞助贴片相同——在高速运动中建立识别度，也把车手、车队与赞助商组织成一套可远距离读取的视觉编码。</p>
+      <h2>版型与五金：90 年代日本雪服的实用主义</h2>
+      <p>它采用短款 <strong>bomber 竞速版型</strong>，立领负责防风，下摆松紧负责收腰，避免雪场活动时衣摆上移；肩线、袖型与胸前比例明显受到机车夹克和赛车服影响，而不是传统滑雪服的宽松轮廓。LINE300 专属拉头带有<strong>环形大拉环</strong>，戴滑雪手套也能快速拉动；PHENIX 刻印长方形拉片、原配按扣与赛车风徽章布标共同构成了这件藏品的识别细节。</p>
+      <h2>从 F1 围场到雪道</h2>
+      <p>1990 年代正是 F1 赛车服、MotoGP 连体皮衣与竞速滑雪服共享高饱和色块和贴片美学的年代。PHENIX 把 FORMULA 竞速线、日本制版型与车手联名元素放进一件短款雪服，等于是把「围场视觉」翻译成了「雪场装备」。今天回看，它不仅是一件复古雪服，也是研究 F1 赛车服设计如何外溢到冬季运动的一个清晰切片。</p>
+      <blockquote><p>藏品说明依据用户提供的实物描述与图片整理；具体生产年份、联名授权范围与型号细节，仍应以品牌档案、原始吊牌和同期目录为准。</p></blockquote>
+    `
+  },
+  {
+    id: "yamaha-marlboro-livery",
+    title: "从 Speed Block 到 Marlboro Yamaha：机车服上的两种雅马哈",
+    subtitle: "黄黑几何与红白贴片，记录了 1970–90 年代赛道视觉的转向",
+    date: "2026-12-28",
+    readTime: "6 分钟",
+    tags: ["Yamaha", "Marlboro", "机车服", "涂装文化"],
+    excerpt: "Kenny Roberts 的黄黑 Speed Block 与 Eddie Lawson、Wayne Rainey 的红白厂队服，是雅马哈 Vintage 机车服最重要的两条收藏线索；它们也见证了赛事赞助如何改变一件皮衣的视觉结构。",
+    content: `
+      <p>如果说 Schott Perfecto 代表了机车夹克的文化符号，那么 1970–90 年代的雅马哈厂队皮衣，就是<strong>竞技机车服</strong>最鲜明的时代标本。它们可以大致分成两种视觉体系：以 Kenny Roberts 为代表的黄黑 <strong>Speed Block / Chain Block</strong>，以及以 Eddie Lawson、Wayne Rainey 为代表的 <strong>Marlboro Yamaha 红白涂装</strong>。</p>
+      <h2>Speed Block：让车手成为移动的商标</h2>
+      <p>1970 年代初，美国雅马哈为了在欧美品牌环伺的北美市场提高辨识度，把黄色底色与黑色链块图案组合在一起。1978 年 Kenny Roberts 驾驶 YZR500 进入世界 GP，黄黑 Chain Block 与队友 Johnny Cecotto 的白红 Speed Block 同场出现；Roberts 随后完成 1978–1980 年 500cc 三连冠，也让这套几何图案从车身延伸到皮衣、头盔与车队夹克。</p>
+      <p>这类机车服的设计逻辑非常直接：用大面积高对比色块让车手在高速画面和看台远处被认出，再把号码、车队徽标与次级赞助商标识嵌入色块之间。服装在这里不是装饰，而是整车涂装的延伸。</p>
+      <h2>Marlboro Yamaha：赞助体系接管了版面</h2>
+      <p>进入 1980 年代，烟草赞助成为世界摩托车锦标赛的重要资金来源，Yamaha 车队也出现了以红白为主、配合 Marlboro 视觉识别的厂队涂装。Eddie Lawson 在 1984、1986、1988 年三夺 500cc 世界冠军，Wayne Rainey 又在 1990–1992 年实现三连冠，红白赛车与连体皮衣由此成为一代车迷的共同记忆。</p>
+      <p>与 Speed Block 相比，这一时期的机车服版面更强调<strong>等级与秩序</strong>：主赞助商占据胸腹与手臂最醒目的位置，次级标识按面积递减排列，车手号码和队徽则成为视觉锚点。今天 Vintage 市场上一条完整皮衣的价值，往往就取决于这些贴片是否齐全、是否属于正确赛季。</p>
+      <h2>收藏时看什么？</h2>
+      <ul>
+        <li><strong>涂装体系：</strong>先判断是黄黑 Speed Block，还是红白赞助涂装，两者对应不同年代与车手。</li>
+        <li><strong>贴片完整性：</strong>胸、肩、手臂与腿部的赞助商标识是否成组保存，比单纯看面料更关键。</li>
+        <li><strong>版型与护具：</strong>1980 年代连体皮衣的驼峰、肩部皮革拼接与膝部滑块，反映了当时的空气动力学与防护理念。</li>
+        <li><strong>使用痕迹：</strong>皮革自然形成的褶皱与光泽，是赛道服独有的“穿着履历”，但修补与换标也会影响藏品判断。</li>
+      </ul>
+      <blockquote><p>Marlboro Yamaha 在此作为赛事赞助与视觉文化档案被记录，不代表任何烟草产品推广。</p></blockquote>
+    `
+  },
   {
     id: "why-one-piece",
     title: "为什么赛车服都是连体的？",
