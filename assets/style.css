@@ -471,6 +471,8 @@ main { flex: 1; padding-top: 48px; padding-bottom: 72px; }
 }
 .footer-brand { font-family: var(--serif); color: var(--text); font-weight: 600; }
 .footer-sep { margin: 0 6px; opacity: .5; }
+.visitor-count { display: inline-flex; align-items: center; flex-wrap: wrap; font-variant-numeric: tabular-nums; }
+.visitor-count strong { color: var(--text-soft); font-weight: 600; min-width: 1ch; }
 .site-footer a:hover { color: var(--accent-text); }
 
 /* ===== 响应式 ===== */
