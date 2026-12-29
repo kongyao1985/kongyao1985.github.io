@@ -13,7 +13,7 @@ const SITE = {
   role: "独立装备文化档案 · 速度美学研究",
   about: [
     "「机车服文化志」是一份聚焦赛车服、摩托车骑行服与竞速滑雪服的独立档案。我们关心的不只是衣服好不好看，而是它为什么长成这样：每一次面料革新、每一条安全法规、每一块赞助商贴片背后，都是速度与生存之间的博弈。",
-    "这里收录三条互相纠缠的谱系：F1 方程式赛车服、摩托车机车服，以及把 F1 赛车服设计语言带进雪场的竞速滑雪服；也记录 phenix、GW SPORT（GOLDWIN MOTORCYCLE）、Yamaha、Honda、ellesse、ASICS，以及 Alpinestars、DAINESE、Schott NYC、BOGNER 等十家核心厂牌，加上 Sparco、RS-TAICHI、Lewis Leathers、Colmar、Perfect Moment、PUMA 等延伸谱系，如何用各自的技术与审美塑造了「速度穿着」的百年视觉史。",
+    "这里收录三条互相纠缠的谱系：F1 方程式赛车服、摩托车机车服，以及把 F1 赛车服设计语言带进雪场的竞速滑雪服；也记录 phenix、GW SPORT（GOLDWIN MOTORCYCLE）、Yamaha、Honda、ellesse、FILA、ASICS，以及 Alpinestars、DAINESE、Schott NYC、BOGNER 等十一家核心厂牌，加上 Sparco、RS-TAICHI、Lewis Leathers、Colmar、Perfect Moment、PUMA 等延伸谱系，如何用各自的技术与审美塑造了「速度穿着」的百年视觉史。",
     "本站为纯静态文化资料站，内容基于公开品牌史料与赛事规则整理，供装备爱好者阅读与考据。"
   ],
   links: [
@@ -293,6 +293,36 @@ const BRANDS = [
     signature: ["Jet Ski Pants 滑雪裤", "外露 logo 设计", "半网球 + 雪板尖标志", "80s 拼色滑雪夹克"]
   },
   {
+    id: "fila",
+    name: "FILA",
+    cn: "斐乐",
+    country: "意大利",
+    founded: "1911",
+    field: "滑雪服 / 意式运动美学",
+    lines: ["ski"],
+    mark: "FL",
+    color: "#2b58a8",
+    tagline: "从比耶拉的羊毛织物到阿尔卑斯赛服，把意式条纹带上雪道",
+    summary: "1911 年创立于意大利比耶拉的百年纺织与运动品牌，1981 年推出 SNOW TIME 专业滑雪系列；1980–90 年代伴随 Alberto Tomba、Deborah Compagnoni 与 Ingemar Stenmark 等雪上传奇，把高饱和色块与醒目字标带进世界赛场。",
+    story: [
+      "1911 年，FILA 兄弟在意大利阿尔卑斯山脚下的比耶拉（Biella）创立家族纺织企业，最初生产内衣与羊毛针织品，依托当地羊毛纺织传统积累面料工艺。1972 年启用以字母 f 为主元素的经典商标，1973 年正式进入高机能运动服饰，从竞赛网球服起步，随后扩展到滑雪、高尔夫、篮球等项目；竖条纹与红白蓝配色逐渐成为品牌最具辨识度的视觉语言。",
+      "1981 年，FILA 推出专为顶级赛事打造的 SNOW TIME 专业滑雪系列，开始系统化研发滑雪装备。80 年代末至 90 年代，品牌与意大利高山滑雪传奇 Alberto Tomba（阿尔伯托·汤巴）、Deborah Compagnoni（黛博拉·康帕尼奥尼），以及瑞典名将 Ingemar Stenmark（英格玛·史坦马克）建立长期合作；汤巴身着色彩鲜明、剪裁贴身的 FILA 比赛服夺冠的画面，成为一代雪场记忆。1998 年长野冬奥会，FILA 为意大利代表团设计的比赛服亦被视为当届具有代表性的装备之一。",
+      "2004 年，FILA 成为意大利国家滑雪队官方合作伙伴，此后持续深耕冰雪竞技装备。2026 年米兰冬奥会期间，FILA 为意大利、荷兰、挪威、加拿大、中国及中国香港等 6 个国家及地区的 12 支代表队提供装备，并在米兰 FILA HUB 中梳理了自 1981 年 SNOW TIME 以来的经典比赛服；其与中国自由式滑雪空中技巧国家队共同研发的「4810 凌峰科技」比赛服，把暖动分区与复合防护面料整合进竞技剪裁，并延伸到「4810 凌峰雪壳」等大众产品线。",
+      "在「赛车服语言进入雪场」这条线索上，FILA 与 ellesse 互为镜像：ellesse 把商标穿在衣服外面，FILA 则把鲜明条纹、大面积色块与赞助标识组织成一套便于远距离识别的赛场视觉。它并非 F1 赛车服制造商，却与同期 F1 赛服共享了「高对比几何 + 贴片阵列 + 贴身线条」的竞速语法，成为 1980–90 年代雪服与赛车服审美合流的代表性意式样本。"
+    ],
+    milestones: [
+      { y: "1911", t: "FILA 兄弟在意大利比耶拉创立家族纺织企业" },
+      { y: "1972", t: "启用以字母 f 为主元素的经典商标" },
+      { y: "1973", t: "跨足高机能运动服饰，从竞赛网球服起步" },
+      { y: "1981", t: "推出 SNOW TIME 专业滑雪系列" },
+      { y: "1980s–90s", t: "与 Tomba、Stenmark、Compagnoni 等名将合作" },
+      { y: "1998", t: "为长野冬奥意大利代表团设计比赛服" },
+      { y: "2004", t: "成为意大利国家滑雪队官方合作伙伴" },
+      { y: "2026", t: "米兰冬奥为多国代表队提供装备，发布 4810 凌峰科技体系" }
+    ],
+    signature: ["1981 SNOW TIME 滑雪系列", "Tomba 年代比赛服", "红白蓝竖条纹", "4810 凌峰雪壳"]
+  },
+  {
     id: "asics",
     name: "ASICS",
     cn: "亚瑟士（疑为「ascia」所指）",
@@ -509,7 +539,9 @@ const CLASSICS = [
   { year: "1990s", name: "驼峰连体皮衣", brand: "Dainese", cat: "moto", tag: "空气动力", desc: "背部驼峰整流减少头盔后湍流、减轻颈部压力，与膝部滑块一起成为公路赛连体皮衣的标准配置。", images: ["assets/img/classics/guy-martin-dainese-tt.jpg"], photoNote: "2013 年 Guy Martin 身着 Dainese 连体皮衣出战曼岛 TT，可见 1990 年代确立并延续的背部驼峰结构。" },
   { year: "2007–2009", name: "D-air® racing 与 Tech-Air®", brand: "Dainese / Alpinestars", cat: "moto", tag: "气囊实战", desc: "2007 年 D-air® racing 在瓦伦西亚首次自动触发，2009 年 Alpinestars Tech-Air® 登陆 MotoGP；电子传感器与数十毫秒充气把「主动防护」带上赛道。" },
   { year: "2020", name: "FIA 8856-2018 赛服体系", brand: "Alpinestars / Sparco 等", cat: "f1", tag: "法规升级", desc: "700℃ 12 秒耐燃、内衣与头巾纳入认证；格罗斯让巴林站火海逃生验证了整套防火装备的价值。", images: ["assets/img/classics/grosjean-vf20-2020.jpg"], photoNote: "2020 年巴林站事故后的 Haas VF-20 残骸，F1 展览「Survival」展区；该事故验证了 FIA 8856-2018 防火体系。" },
-  { year: "2025", name: "BWT Alpine F1 胶囊滑雪系列", brand: "Perfect Moment × Alpine F1", cat: "ski", tag: "当代跨界", desc: "围绕法国高山传统与 F1 空气动力学工程推出 20 件单品，把车队竞速色彩、赛车服条纹与 RECCO® 雪崩救援技术带进雪道。" }
+  { year: "2025", name: "BWT Alpine F1 胶囊滑雪系列", brand: "Perfect Moment × Alpine F1", cat: "ski", tag: "当代跨界", desc: "围绕法国高山传统与 F1 空气动力学工程推出 20 件单品，把车队竞速色彩、赛车服条纹与 RECCO® 雪崩救援技术带进雪道。" },
+  { year: "1981", name: "SNOW TIME 专业滑雪系列", brand: "FILA", cat: "ski", tag: "系统化竞速", desc: "FILA 首个面向顶级赛事的系统化滑雪装备系列，把比耶拉的纺织工艺与意式高对比色块、竖条纹结合，开启品牌在冬奥会赛场的装备史。" },
+  { year: "1990s", name: "Alberto Tomba 的 FILA 比赛服", brand: "FILA", cat: "ski", tag: "雪场传奇配色", desc: "意大利高山滑雪名将 Alberto Tomba 在 1980 年代末至 1990 年代身穿的 FILA 贴身竞速赛服，以鲜明色块与醒目字标成为阿尔卑斯赛道的标志性视觉，也与同期 F1 赛服共享高对比贴片美学。" }
 ];
 
 /* ===== 文化史时间线 ===== */
@@ -520,8 +552,8 @@ const TIMELINE = [
   { year: "1959–1965", title: "日本厂牌登上世界赛场", tag: "origin", desc: "ellesse 创立；本田 1959 首战曼岛 TT、1964 进入 F1、1965 墨西哥站夺 F1 首胜；雅马哈 1961 首登世界 GP。" },
   { year: "1970s", title: "功能与时尚合流", tag: "ski", desc: "成套与连体滑雪服普及，ellesse Jet Ski Pants 外露 logo；1975 年 FIA 首次规定 F1 赛服须防火；phenix 1979 率先使用 Gore-Tex。" },
   { year: "1976–1979", title: "劳达火灾与 Nomex 时代", tag: "f1", desc: "1976 年纽博格林火灾事故推动芳纶防火服普及，1979 年五层 Nomex 赛服登场，安全防护成为 F1 装备核心。" },
-  { year: "1980s", title: "霓虹、色块与赞助贴片", tag: "ski", desc: "F1 赛服与连体雪服共享高饱和荧光色块、斜切拼贴与胸前矩形贴片；phenix FORMULA、Bogner Formula W 与 ellesse 把雪场变成时尚舞台。" },
-  { year: "1990s", title: "驼峰、滑块与日本中古黄金期", tag: "moto", desc: "MotoGP 皮衣加入背部驼峰与膝部滑块；ASICS 黑银滑雪服、phenix 与 Goldwin 的 90 年代机能装备成为今日复古收藏热点。" },
+  { year: "1980s", title: "霓虹、色块与赞助贴片", tag: "ski", desc: "FILA 1981 年推出 SNOW TIME 专业滑雪系列；F1 赛服与连体雪服共享高饱和荧光色块、斜切拼贴与胸前矩形贴片；phenix FORMULA、Bogner Formula W 与 ellesse 把雪场变成时尚舞台。" },
+  { year: "1990s", title: "驼峰、滑块与日本中古黄金期", tag: "moto", desc: "MotoGP 皮衣加入背部驼峰与膝部滑块；Alberto Tomba 身着 FILA 比赛服成为阿尔卑斯赛场标志；ASICS 黑银滑雪服、phenix 与 Goldwin 的 90 年代机能装备成为今日复古收藏热点。" },
   { year: "1995–2018", title: "气囊进入赛道", tag: "moto", desc: "1995 年 Lino Dainese 画下 D-air® 雏形，2000 年展示原型，2007 年瓦伦西亚首次赛场触发；2009 年 Alpinestars Tech-Air® 登陆 MotoGP；2018 年 FIM 强制 MotoGP 赛车服配备气囊。" },
   { year: "2020s", title: "跨界与体系化", tag: "f1", desc: "FIA 8856-2018 提升防火标准；Alpinestars RSRV、F1 × 时装联名、Perfect Moment × Alpine F1 让赛车服语言彻底进入日常与雪场。" }
 ];
@@ -661,7 +693,7 @@ const ESSAYS = [
       <h2>商业逻辑决定版面</h2>
       <p>顶级赛车与滑雪队需要巨额经费，车身、雪板与赛服便成为最显眼的广告位。主赞助商占据胸腹大面积区域，次级赞助商按级别排布在袖子、肩部与腿部；车队徽标与制造商标识则固定在领口、左胸等可见位置。为了避免破坏整体识别度，设计师把杂乱的商业信息组织成对称、带节奏的色块阵列。</p>
       <h2>从 ellesse 到 F1 联名</h2>
-      <p>ellesse 在 1970 年代率先把商标外露当作设计元素，让 logo 本身成为视觉主体；雅马哈的 speed block 把色块变成品牌识别；F1 车队则用热转印把赞助标识直接印在防火外层上以减轻重量。到了 2020 年代，Perfect Moment × Alpine F1 的 Race Track Ski Suit 甚至把「贴片位置」当作复古符号来复刻，只是换成了更干净的几何留白。</p>
+      <p>ellesse 在 1970 年代率先把商标外露当作设计元素，让 logo 本身成为视觉主体；FILA 则以竖条纹、红白蓝配色与大面积色块组织赛场识别，1981 年 SNOW TIME 之后这套语言在 Tomba 的比赛服上被推到极致；雅马哈的 speed block 把色块变成品牌识别；F1 车队则用热转印把赞助标识直接印在防火外层上以减轻重量。到了 2020 年代，Perfect Moment × Alpine F1 的 Race Track Ski Suit 甚至把「贴片位置」当作复古符号来复刻，只是换成了更干净的几何留白。</p>
       <blockquote><p>当一块布同时要防火、要减速、要拉赞助、要被镜头认出，它便不可避免地成为一件平面设计作品。</p></blockquote>
       <h2>收藏者的眼光</h2>
       <p>今天中古市场上，一件 80–90 年代队服的价值往往取决于年代、国家队/车队背景、贴片完整度与配色稀有度。那些曾经代表商业合作的矩形，如今反倒成了最迷人的时代印记。</p>
@@ -680,7 +712,7 @@ const ESSAYS = [
       <h2>日本：把功能拆到毫米</h2>
       <p>phenix 的一件滑雪服，肩部内层可能同时使用五种面料——这一块要弹性、那一块要透气、另一块要耐磨。1980 年代 phenix 就建立了上百人的基础研发中心，至今仍保留资深版师手工打版。GW SPORT 的 C.A.S.E. 理念与 Goldwin 的滑雪工艺一脉相承，把防水透湿、通风、穿脱便利性系统化。ASICS 的 90 年代黑银滑雪套装，则把运动科学带来的贴合感转化成利落轮廓。</p>
       <h2>意大利：把速度做成造型</h2>
-      <p>ellesse 从裁缝家庭出身，敢把商标穿在外面、敢把滑雪裤做成喇叭形；Alpinestars 从阿尔卑斯山脚的皮革工坊起步，把滑雪靴、越野靴、F1 赛服与高级时尚联名连成一条线；Dainese 用驼峰与 D-Air® 气囊重新定义了赛道皮衣，也始终保持鲜明的意式线条。意大利体系更愿意让装备「被看见」。</p>
+      <p>ellesse 从裁缝家庭出身，敢把商标穿在外面、敢把滑雪裤做成喇叭形；FILA 从比耶拉的百年纺织厂出发，把面料工艺、竖条纹与 Tomba 年代的赛场配色沉淀为冰雪装备资产；Alpinestars 从阿尔卑斯山脚的皮革工坊起步，把滑雪靴、越野靴、F1 赛服与高级时尚联名连成一条线；Dainese 用驼峰与 D-Air® 气囊重新定义了赛道皮衣，也始终保持鲜明的意式线条。意大利体系更愿意让装备「被看见」。</p>
       <h2>交汇处：当代赛车服</h2>
       <p>今天的顶级装备越来越难用国别切分：日本品牌强化视觉与街头表达，意大利品牌深耕材料与传感器，F1 与 MotoGP 的队服则由跨国团队共同完成。但回看 phenix 的 FORMULA、GW SPORT 的红色尼龙夹克与 ellesse 的 Jet Ski Pants，那份各自鲜明的性格，恰恰是装备文化最值得收藏的部分。</p>
     `
