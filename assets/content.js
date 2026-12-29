@@ -138,6 +138,16 @@ const CATEGORIES = [
   }
 ];
 
+/* ===== 品牌谱系划分（滑雪服 / 机车服 / F1 赛车服） ===== */
+const BRAND_LINES = [
+  { id: "ski", title: "滑雪服厂家", en: "SKIWEAR & ALPINE RACEWEAR",
+    desc: "从尼龙与弹力滑雪裤，到 FORMULA 竞速线、连体雪服与 F1 车队联名雪服，把围场剪裁带上雪道。" },
+  { id: "moto", title: "机车服厂家", en: "MOTORCYCLE RACEWEAR & LEATHER",
+    desc: "连体皮衣、Café Racer 夹克、日系纺织机能与电子气囊，围绕「如何摔得更安全」演化百年。" },
+  { id: "f1", title: "F1 赛车服厂家", en: "FORMULA 1 NOMEX RACE SUITS",
+    desc: "以 FIA 8856-2018 防火标准为核心，为开放式座舱打造 Nomex 连体赛服与车队涂装。" }
+];
+
 /* ===== 品牌档案 ===== */
 const BRANDS = [
   {
@@ -147,6 +157,7 @@ const BRANDS = [
     country: "日本",
     founded: "1952",
     field: "专业滑雪服 / 竞速雪服",
+    lines: ["ski"],
     mark: "PH",
     color: "#e05a2b",
     tagline: "不死鸟的尼龙革命，日本雪服的技术标杆",
@@ -175,6 +186,7 @@ const BRANDS = [
     country: "日本",
     founded: "1983",
     field: "摩托车骑行服 / 越野与街道机能",
+    lines: ["moto"],
     mark: "GW",
     color: "#d33f3a",
     tagline: "Goldwin 的骑行血脉，把滑雪机能带进机车服",
@@ -201,6 +213,7 @@ const BRANDS = [
     country: "日本",
     founded: "1955",
     field: "赛车工厂 / 车队装备与涂装文化",
+    lines: ["moto"],
     mark: "YA",
     color: "#2b5fa8",
     tagline: "音叉与速度方块：把涂装变成机车服的通用语",
@@ -232,6 +245,7 @@ const BRANDS = [
     country: "日本",
     founded: "1948",
     field: "F1 与 MotoGP 双线厂队 / 骑行装备",
+    lines: ["f1", "moto"],
     mark: "HO",
     color: "#d8272d",
     tagline: "从曼岛 TT 到 F1 领奖台，红白涂装里的两轮与四轮",
@@ -258,6 +272,7 @@ const BRANDS = [
     country: "意大利",
     founded: "1959",
     field: "滑雪服 / 运动时尚先驱",
+    lines: ["ski"],
     mark: "EL",
     color: "#b83280",
     tagline: "把商标穿在衣服外面的人，雪场时尚的起点",
@@ -284,6 +299,7 @@ const BRANDS = [
     country: "日本",
     founded: "1949",
     field: "综合运动装备 / 早期滑雪与速滑服",
+    lines: ["ski"],
     mark: "AS",
     color: "#1b7a78",
     tagline: "从鬼冢虎到综合运动巨头，被复古雪圈重新发现的黑银年代",
@@ -309,6 +325,7 @@ const BRANDS = [
     country: "意大利",
     founded: "1963",
     field: "F1 / MotoGP 专业赛服与气囊",
+    lines: ["f1", "moto"],
     mark: "AS",
     color: "#c8102e",
     tagline: "雪山脚下的皮革工坊，同时征服了 F1 座舱与 MotoGP 弯道",
@@ -337,6 +354,7 @@ const BRANDS = [
     country: "意大利",
     founded: "1972",
     field: "摩托车连体皮衣 / 护具与气囊",
+    lines: ["moto"],
     mark: "DA",
     color: "#1a1a1a",
     tagline: "从彩色皮衣到 D-air®，把「安全」做成一门设计学科",
@@ -365,6 +383,7 @@ const BRANDS = [
     country: "美国",
     founded: "1913",
     field: "机车皮衣 / 美式外穿文化",
+    lines: ["moto"],
     mark: "SC",
     color: "#8a6a3b",
     tagline: "一块 5.5 美元的皮革，缝出了二十世纪的反叛轮廓",
@@ -392,6 +411,7 @@ const BRANDS = [
     country: "德国",
     founded: "1932",
     field: "高山滑雪服 / 竞速雪服与滑雪时尚",
+    lines: ["ski"],
     mark: "BG",
     color: "#c2202e",
     tagline: "Formula W 的 W 条纹与 1975 连体雪服，把雪道变成秀场",
@@ -417,13 +437,13 @@ const BRANDS = [
 
 /* ===== 延伸品牌（谱系补充） ===== */
 const MORE_BRANDS = [
-  { name: "Lewis Leathers", year: "1892", country: "英国", note: "英国最古老的机车皮衣品牌，前身 D. Lewis 从男装与飞行服转向摩托装备；1958 年推出 Lightning No.391，成为 Café Racer、Rockers 与朋克乐队的共同制服，2012 年起与 Comme des Garçons 的涂鸦标语联名轰动时装圈。" },
-  { name: "Colmar", year: "1923", country: "意大利", note: "Irma Colombo 为 Zeno Colò 缝制的 Colò 紧身赛服，助其在 1952 奥斯陆冬奥夺得速降金牌，是竞速雪服史上第一件标志性紧身赛服。" },
-  { name: "Sparco", year: "1977", country: "意大利", note: "由 E. Glorioso 与 A. Parisi 创立于都灵，以防火赛车服起家，1978 年推出超越当时 FIA 标准的 11 秒防火服；1983 年 Nelson Piquet 穿 Sparco 赛服夺得 F1 世界冠军，2017 年 Prime SP-16 把赛服面料压到 240g/㎡。" },
-  { name: "RS-TAICHI", year: "1975", country: "日本", note: "前铃木/本田厂队车手吉村太一创立于大阪，以「车手视角」开发轻薄 CE 护具与亚洲版型；1988 年 Kevin Schwantz 穿其连体皮衣赢下首个 500cc 分站冠军，2015 年 TECCELL 轻量化护胸与 T.I.P.S. 滑块延续了实用主义基因。" },
-  { name: "Perfect Moment", year: "1984", country: "法国 / 美国", note: "滑雪运动员兼极限运动电影人 Thierry Donard 创立于霞慕尼，2010 年由 Max 与 Jane Gottschalk 重塑；所有雪服标配 RECCO® 救援系统，2025 年与 BWT Alpine F1 推出 20 件胶囊系列，把 F1 涂装带入雪道。" },
-  { name: "Marlboro Yamaha", year: "1980s–1990s", country: "赞助文化 / 日本厂队", note: "Marlboro 并非服装制造商，而是 1980–90 年代世界摩托车锦标赛最重要的赞助商之一。其与 Yamaha 厂队合作形成的红白涂装、弧形视觉符号与胸前贴片阵列，深刻影响了连体皮衣、车队夹克与复古骑行服设计。本站将其作为赛事赞助文化档案收录，不代表任何烟草产品推广。" },
-  { name: "PUMA Motorsport", year: "2004", country: "德国", note: "自 2004 年起成为 Scuderia Ferrari F1 车队官方服装伙伴，2025 年迎来合作二十周年，为法拉利车手打造 Nomex 防火赛服，同时把跃马红、白线与复古赛车夹克推向街头。" }
+  { name: "Lewis Leathers", year: "1892", country: "英国", note: "英国最古老的机车皮衣品牌，前身 D. Lewis 从男装与飞行服转向摩托装备；1958 年推出 Lightning No.391，成为 Café Racer、Rockers 与朋克乐队的共同制服，2012 年起与 Comme des Garçons 的涂鸦标语联名轰动时装圈。", lines: ["moto"] },
+  { name: "Colmar", year: "1923", country: "意大利", note: "Irma Colombo 为 Zeno Colò 缝制的 Colò 紧身赛服，助其在 1952 奥斯陆冬奥夺得速降金牌，是竞速雪服史上第一件标志性紧身赛服。", lines: ["ski"] },
+  { name: "Sparco", year: "1977", country: "意大利", note: "由 E. Glorioso 与 A. Parisi 创立于都灵，以防火赛车服起家，1978 年推出超越当时 FIA 标准的 11 秒防火服；1983 年 Nelson Piquet 穿 Sparco 赛服夺得 F1 世界冠军，2017 年 Prime SP-16 把赛服面料压到 240g/㎡。", lines: ["f1"] },
+  { name: "RS-TAICHI", year: "1975", country: "日本", note: "前铃木/本田厂队车手吉村太一创立于大阪，以「车手视角」开发轻薄 CE 护具与亚洲版型；1988 年 Kevin Schwantz 穿其连体皮衣赢下首个 500cc 分站冠军，2015 年 TECCELL 轻量化护胸与 T.I.P.S. 滑块延续了实用主义基因。", lines: ["moto"] },
+  { name: "Perfect Moment", year: "1984", country: "法国 / 美国", note: "滑雪运动员兼极限运动电影人 Thierry Donard 创立于霞慕尼，2010 年由 Max 与 Jane Gottschalk 重塑；所有雪服标配 RECCO® 救援系统，2025 年与 BWT Alpine F1 推出 20 件胶囊系列，把 F1 涂装带入雪道。", lines: ["ski"] },
+  { name: "Marlboro Yamaha", year: "1980s–1990s", country: "赞助文化 / 日本厂队", note: "Marlboro 并非服装制造商，而是 1980–90 年代世界摩托车锦标赛最重要的赞助商之一。其与 Yamaha 厂队合作形成的红白涂装、弧形视觉符号与胸前贴片阵列，深刻影响了连体皮衣、车队夹克与复古骑行服设计。本站将其作为赛事赞助文化档案收录，不代表任何烟草产品推广。", lines: ["moto"] },
+  { name: "PUMA Motorsport", year: "2004", country: "德国", note: "自 2004 年起成为 Scuderia Ferrari F1 车队官方服装伙伴，2025 年迎来合作二十周年，为法拉利车手打造 Nomex 防火赛服，同时把跃马红、白线与复古赛车夹克推向街头。", lines: ["f1"] }
 ];
 
 /* ===== 经典款式档案 ===== */

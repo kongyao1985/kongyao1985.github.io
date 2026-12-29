@@ -8,7 +8,10 @@
   const mainNav = document.getElementById("mainNav");
 
   let classicFilter = "all";
+  let brandFilter = "all";
   let essayKeyword = "";
+
+  const LINE_SHORT = { ski: "SKI 滑雪服", moto: "MOTO 机车服", f1: "F1 赛车服" };
 
   yearEl.textContent = new Date().getFullYear();
 
@@ -71,11 +74,21 @@
       tagsHtml(c.tags) + '<span class="category-cta">进入谱系</span></div></a>';
   }
 
+  function lineBadges(lines, clickable) {
+    const tag = clickable ? "a" : "span";
+    return '<div class="line-badges">' + (lines || []).map(function (l) {
+      return '<' + tag + ' class="line-badge line-' + esc(l) + '"' +
+        (clickable ? ' href="#/brands/' + esc(l) + '" title="查看该谱系厂牌"' : '') + '>' +
+        esc(LINE_SHORT[l] || l) + '</' + tag + '>';
+    }).join("") + '</div>';
+  }
+
   function brandCard(b) {
     return '<a class="brand-card" style="--brand-color:' + esc(b.color) + '" href="#/brand/' + esc(b.id) + '">' +
       '<div class="brand-top"><span class="brand-mark">' + esc(b.mark) + '</span><div>' +
       '<div class="brand-name">' + esc(b.name) + '</div><div class="brand-cn">' + esc(b.cn) + '</div></div></div>' +
       '<p>' + esc(b.summary) + '</p>' +
+      lineBadges(b.lines, false) +
       '<div class="brand-foot"><span>' + esc(b.country) + ' · ' + esc(b.founded) + '</span><em>查看档案 →</em></div></a>';
   }
 
@@ -135,7 +148,7 @@
       </section>
 
       <section class="section">
-        ${sectionHead("核心厂牌档案", "MANUFACTURERS & HERITAGE", { href: "#/brands", text: "十家品牌详解 →" })}
+        ${sectionHead("核心厂牌档案", "MANUFACTURERS & HERITAGE · SKI / MOTO / F1", { href: "#/brands", text: "按谱系浏览全部 →" })}
         <div class="brand-grid">${BRANDS.map(brandCard).join("")}</div>
       </section>
 
@@ -194,29 +207,61 @@
     `;
   }
 
-  /* ===== 品牌列表 ===== */
-  function renderBrands() {
+  /* ===== 品牌列表（按滑雪服 / 机车服 / F1 赛车服划分） ===== */
+  function renderBrands(filter) {
+    brandFilter = filter || "all";
     setNav("brands");
     setTitle("品牌档案");
+    const allBrands = BRANDS.concat(MORE_BRANDS);
+    const tabs = [{ id: "all", title: "全部谱系" }].concat(BRAND_LINES.map(function (l) {
+      return { id: l.id, title: l.title };
+    }));
+    const groups = BRAND_LINES.filter(function (l) {
+      return brandFilter === "all" || brandFilter === l.id;
+    }).map(function (l) {
+      const core = BRANDS.filter(function (b) { return (b.lines || []).indexOf(l.id) !== -1; });
+      const more = MORE_BRANDS.filter(function (b) { return (b.lines || []).indexOf(l.id) !== -1; });
+      return '<section class="brand-group" id="brand-group-' + esc(l.id) + '">' +
+        '<div class="brand-group-head"><div><h2>' + esc(l.title) + '</h2>' +
+        '<span class="section-en">' + esc(l.en) + '</span></div>' +
+        '<span class="brand-group-count">核心 ' + core.length + ' · 延伸 ' + more.length + '</span></div>' +
+        '<p class="brand-group-desc">' + esc(l.desc) + '</p>' +
+        (core.length ? '<div class="brand-subhead">CORE ARCHIVES · 核心档案</div><div class="brand-grid">' + core.map(brandCard).join("") + '</div>' : '') +
+        (more.length ? '<div class="brand-subhead">EXTENDED ROSTER · 延伸谱系</div><div class="more-brand-grid">' + more.map(function (b) {
+          return '<article class="more-brand-card"><div class="mb-head"><h3>' + esc(b.name) + '</h3>' +
+            lineBadges(b.lines, false) + '</div>' +
+            '<div class="mb-meta">' + esc(b.country) + ' · ' + esc(b.year) + '</div><p>' + esc(b.note) + '</p></article>';
+        }).join("") + '</div>' : '') +
+        '</section>';
+    }).join("");
+
     app.innerHTML = `
       <a class="back-link" href="#/">← 返回首页</a>
       <div class="panel">
         <div class="panel-header">
-          <span class="panel-kicker">MANUFACTURERS · ${BRANDS.length} CORE ARCHIVES</span>
+          <span class="panel-kicker">MANUFACTURERS · ${BRANDS.length} CORE + ${MORE_BRANDS.length} EXTENDED</span>
           <h1>厂牌档案</h1>
-          <p>从日本滑雪与骑行机能，到意大利皮革工艺、美式机车文化与工厂车队涂装——十家核心厂牌的完整档案，另附 ${MORE_BRANDS.length} 家延伸谱系。</p>
+          <p>按<strong>滑雪服</strong>、<strong>机车服</strong>、<strong>F1 赛车服</strong>三大谱系划分，共收录 ${allBrands.length} 家核心与延伸厂牌；HONDA、Alpinestars 等跨线厂牌会同时出现在对应谱系中。</p>
         </div>
         <div class="notice"><strong>名称小注：</strong>常见名录里写作「WGsport」的，通常是日本 Goldwin 旗下的 <strong>GW SPORT</strong>（现 GOLDWIN MOTORCYCLE）；而「ascia」在本站按品类语境对应为 <strong>ASICS 亚瑟士</strong>。<strong>Marlboro Yamaha</strong> 则作为赛事赞助文化档案收录，用于解读 1980–90 年代红白涂装与机车服贴片美学，不代表任何产品推广。两处品牌名称与相关文化背景均已在档案中说明。</div>
-        <div class="brand-grid" style="margin-top:24px">${BRANDS.map(brandCard).join("")}</div>
+        <div class="category-switch" id="brandLineSwitch">
+          ${tabs.map(function (t) {
+            const n = t.id === "all" ? allBrands.length : allBrands.filter(function (b) {
+              return (b.lines || []).indexOf(t.id) !== -1;
+            }).length;
+            return '<button type="button" class="switch-btn' + (brandFilter === t.id ? ' active' : '') +
+              '" data-brand-line="' + esc(t.id) + '">' + esc(t.title) + ' <span class="switch-count">' + n + '</span></button>';
+          }).join("")}
+        </div>
+        <div class="brand-groups">${groups}</div>
       </div>
-      <section class="section">
-        ${sectionHead("延伸谱系：其他关键厂牌", "EXTENDED ROSTER")}
-        <div class="more-brand-grid">${MORE_BRANDS.map(function (b) {
-          return '<article class="more-brand-card"><h3>' + esc(b.name) + '</h3>' +
-            '<div class="mb-meta">' + esc(b.country) + ' · ' + esc(b.year) + '</div><p>' + esc(b.note) + '</p></article>';
-        }).join("")}</div>
-      </section>
     `;
+    app.querySelectorAll("[data-brand-line]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        const f = btn.getAttribute("data-brand-line");
+        location.hash = f === "all" ? "#/brands" : "#/brands/" + f;
+      });
+    });
   }
 
   /* ===== 品牌详情 ===== */
@@ -238,6 +283,9 @@
             <span class="fact-chip"><b>国家</b>${esc(b.country)}</span>
             <span class="fact-chip"><b>创立</b>${esc(b.founded)}</span>
             <span class="fact-chip"><b>领域</b>${esc(b.field)}</span>
+            <span class="fact-chip"><b>谱系</b>${(b.lines || []).map(function (l) {
+              return '<a href="#/brands/' + esc(l) + '">' + esc(LINE_SHORT[l] || l) + '</a>';
+            }).join(" / ")}</span>
           </div>
         </div>
         <div class="prose">
@@ -395,7 +443,8 @@
   function route() {
     const hash = decodeURIComponent(location.hash || "#/");
     if (hash.indexOf("#/category/") === 0) renderCategory(hash.slice("#/category/".length));
-    else if (hash === "#/brands") renderBrands();
+    else if (hash === "#/brands") renderBrands("all");
+    else if (hash.indexOf("#/brands/") === 0) renderBrands(hash.slice("#/brands/".length));
     else if (hash.indexOf("#/brand/") === 0) renderBrand(hash.slice("#/brand/".length));
     else if (hash === "#/classics") renderClassics();
     else if (hash === "#/history") renderHistory();
