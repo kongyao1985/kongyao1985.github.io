@@ -690,7 +690,7 @@ const MORE_BRANDS = [
 
 /* ===== 经典款式真实影像来源（Wikimedia Commons 开放授权） ===== */
 const PHOTO_CREDITS = {
-  "assets/img/phenix-line300-jean-alesi-detail-01.jpg": { caption: "PHENIX LINE300 Jean Alesi 联名雪服正面细节（日本制藏品）", author: "本站藏品", license: "用户提供藏品影像" },
+  "assets/img/phenix-line300-jean-alesi-wearing-01.jpg": { caption: "PHENIX LINE300 Jean Alesi 赛车色雪服人物穿着图", author: "本站藏品", license: "用户提供图片" },
   "assets/img/phenix-line300-jean-alesi-detail-02.jpg": { caption: "PHENIX LINE300 Jean Alesi 联名雪服拉头、徽章与配色细节", author: "本站藏品", license: "用户提供藏品影像" },
   "assets/img/classics/schott-613-70s.jpg": { caption: "1970 年代 Schott Perfecto 613 实物", author: "Crippe / Zeus Cervas", license: "Public domain", page: "https://commons.wikimedia.org/wiki/File:70s_Schott_613.jpg" },
   "assets/img/classics/schott-613-new.jpg": { caption: "Schott Perfecto 613 斜拉链机车夹克实物", author: "Crippe", license: "Public domain", page: "https://commons.wikimedia.org/wiki/File:New_613_Schott_Perfecto.jpg" },
@@ -748,7 +748,7 @@ const CLASSICS = [
   { year: "1983", name: "GW SPORT 越野骑行装备", brand: "GW SPORT", cat: "moto", tag: "日系机能", desc: "Goldwin 以越野摩托为核心创立 GW SPORT，把滑雪服的防水透湿、立体剪裁与 C.A.S.E. 理念带进机车服，红标尼龙夹克成为日本复古骑行圈热门藏品。" },
   { year: "1983", name: "Nelson Piquet 的 Sparco 防火赛服", brand: "Sparco", cat: "f1", tag: "首夺 F1 冠军", desc: "成立仅六年的 Sparco 凭借防火赛车服伴随 Nelson Piquet 夺得 F1 世界冠军，由此确立 F1 与 WRC 防护装备的核心地位。", images: ["assets/img/classics/piquet-monza-1983.jpg"], photoNote: "Nelson Piquet 1983 年蒙扎赛后穿着当年冠军赛服的真实照片。" },
   { year: "1980s–90s", name: "FORMULA 国家队雪服", brand: "phenix", cat: "ski", tag: "竞速技术", desc: "挪威与美国高山滑雪队的 phenix 赛服，把贴身剪裁、分区面料与鲜明色块带进大众雪场。" },
-  { year: "1990s", name: "LINE300 Jean Alesi F1 联名滑雪服", brand: "phenix", cat: "ski", tag: "日本制 · 藏品档案", desc: "日本老牌 PHENIX 的 Vintage 90s LINE300 赛车线联名雪服，以传奇法国 F1 车手 Jean Alesi 让·阿莱西为主题。短款 bomber 竞速版型、立领防风、下摆松紧收腰；LINE300 专属拉头带环形大拉环，PHENIX 刻印长方形拉片与原配赛车风徽章布标保存完整，是 F1 赛车服美学进入 90 年代雪场的直接标本。", images: ["assets/img/phenix-line300-jean-alesi-detail-01.jpg", "assets/img/phenix-line300-jean-alesi-detail-02.jpg", "assets/img/classics/jean-alesi-1995.jpg"], photoNote: "前两张为 PHENIX LINE300 Jean Alesi 联名雪服藏品实物细节，第三张为 Jean Alesi 1995 年身穿法拉利 27 号 F1 赛服参赛照。" },
+  { year: "1990s", name: "LINE300 Jean Alesi F1 联名滑雪服", brand: "phenix", cat: "ski", tag: "日本制 · 藏品档案", desc: "日本老牌 PHENIX 的 Vintage 90s LINE300 赛车线联名雪服，以传奇法国 F1 车手 Jean Alesi 让·阿莱西为主题。短款 bomber 竞速版型、立领防风、下摆松紧收腰；LINE300 专属拉头带环形大拉环，PHENIX 刻印长方形拉片与原配赛车风徽章布标保存完整，是 F1 赛车服美学进入 90 年代雪场的直接标本。", images: ["assets/img/phenix-line300-jean-alesi-wearing-01.jpg", "assets/img/phenix-line300-jean-alesi-detail-02.jpg", "assets/img/classics/jean-alesi-1995.jpg"], photoNote: "第一张为 PHENIX LINE300 Jean Alesi 赛车色雪服人物穿着图，第二张为拉头、徽章与配色细节，第三张为 Jean Alesi 1995 年身穿法拉利 27 号 F1 赛服参赛照。" },
   { year: "1990s", name: "黑银拼色滑雪套装", brand: "ASICS", cat: "ski", tag: "复古中古", desc: "带帽外套配吊带裤的黑银拼色套装，把速滑竞速的流线剪裁与金属感色块结合，成为日本中古雪服市场辨识度极高的「90s ASICS SKI」风格。" },
   { year: "1999", name: "T-Age 皮革连体服", brand: "Dainese", cat: "moto", tag: "金圆规奖", desc: "首件也是迄今唯一获得意大利 Compasso d'Oro（金圆规奖）的摩托车皮革连体服，以立体剪裁与护具整合重塑舒适性与防护。" },
   { year: "1990s", name: "驼峰连体皮衣", brand: "Dainese", cat: "moto", tag: "空气动力", desc: "背部驼峰整流减少头盔后湍流、减轻颈部压力，与膝部滑块一起成为公路赛连体皮衣的标准配置。", images: ["assets/img/classics/guy-martin-dainese-tt.jpg"], photoNote: "2013 年 Guy Martin 身着 Dainese 连体皮衣出战曼岛 TT，可见 1990 年代确立并延续的背部驼峰结构。" },
@@ -829,7 +829,7 @@ const ESSAYS = [
     content: `
       <p>这件 <strong>PHENIX LINE300 Jean Alesi F1 联名滑雪服</strong>，是日本老牌 PHENIX 菲尼克斯在 Vintage 90s 时期留下的赛车线标本。按藏品本体标签与现有描述，它对应传奇法国 F1 车手 <strong>Jean Alesi（让·阿莱西）</strong>的赛车线联名系列：阿莱西在 1990 年代效力法拉利，并于 1995 年加拿大站赢得个人首场 F1 分站冠军，是那一代车迷最鲜明的红色记忆之一。</p>
       <figure class="article-gallery">
-        <img src="assets/img/phenix-line300-jean-alesi-detail-01.jpg?v=20261229h" alt="人物穿着 PHENIX LINE300 Jean Alesi 红白蓝赛车色滑雪服">
+        <img src="assets/img/phenix-line300-jean-alesi-wearing-01.jpg" alt="人物穿着 PHENIX LINE300 Jean Alesi 红白蓝赛车色滑雪服">
         <img src="assets/img/phenix-line300-jean-alesi-detail-02.jpg" alt="PHENIX LINE300 Jean Alesi 雪服拉头、徽章与配色细节">
         <figcaption>左：PHENIX LINE300 Jean Alesi 赛车色雪服人物穿着图；右：雪服拉头、徽章与配色细节。图片由用户提供。</figcaption>
       </figure>
