@@ -336,7 +336,7 @@
         <div class="panel-header">
           <span class="panel-kicker">ICONIC SUITS · 1950s — 2020s</span>
           <h1>经典赛车服与机车服</h1>
-          <p>每一件代表性装备背后，都对应着一次材料、法规或审美上的转折。条目配图取自真实历史照片、车手穿着、藏品实物与同期服装广告，逐张标注来源与授权。</p>
+          <p>每一件代表性装备背后，都对应着一次材料、法规或审美上的转折。仅收录与条目年代、人物或款式直接对应的真实影像，逐张标注来源与授权；暂无可考据影像的条目留空。</p>
         </div>
         <div class="category-switch">
           ${cats.map(function (c) {
