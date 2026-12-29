@@ -332,27 +332,50 @@ const BRANDS = [
     mark: "EL",
     color: "#b83280",
     tagline: "把商标穿在衣服外面的人，雪场时尚的起点",
-    summary: "Leonardo Servadio 以自己姓名首字母 L·S 创立的意大利品牌，凭 Jet Ski Pants 与外露 logo 在 1970 年代改写滑雪服，也重塑了后来赛车服的赞助贴片审美。",
+    summary: "Leonardo Servadio 以姓名首字母 L·S 创立的意大利品牌，从佩鲁贾的裁缝铺走向世界赛场：凭 Jet Ski Pants、外露 logo 与 1974 年绗缝雪服改写滑雪服，也靠意大利「蓝色雪崩」与十国国家队赞助，成为 1970–80 年代可见度最高的滑雪品牌之一。",
     story: [
-      "1959 年，出身裁缝家庭的 Leonardo Servadio 因为找不到合意的滑雪服而自己动手，创立 ellesse；1967 年公司迁至佩鲁贾并设厂。品牌名取自 Leonardo Servadio 的缩写 L+S 的读音。",
-      "1970 年代，ellesse 成为意大利国家滑雪队御用品牌。灵感来自伦敦所见宽腿长裤的 Jet Ski Pants，经加厚膝盖、加固缝线与防雪处理后，兼具喇叭版型与防护功能；品牌更大胆把商标直接作为服装外部装饰，开了运动服外露 logo 的先河。同期填充式滑雪夹克在圣莫里兹、科蒂纳丹佩佐与米兰、伦敦街头同时走红。",
-      "1975 年推出网球线并启用沿用至今的「半个网球 + 双侧红色雪板尖端」标志，随后赞助 Chris Evert、Guillermo Vilas 与 15 岁的 Boris Becker。ellesse 证明了：专业运动装备可以同时是时尚单品——这条思路后来被 F1 车队与滑雪品牌反复验证。"
+      "1959 年，出身裁缝家庭的 Leonardo Servadio 因为找不到合意的滑雪服而自己动手，创立 ellesse；1967 年公司迁至佩鲁贾并设厂。品牌名取自 Leonardo Servadio 的缩写 L+S 的读音。1970 年代，灵感来自伦敦所见宽腿长裤的 Jet Ski Pants，经加厚膝盖、加固缝线与防雪处理后，兼具喇叭版型与防护功能；品牌更大胆把商标直接作为服装外部装饰，开了运动服外露 logo 的先河。",
+      "真正让这家佩鲁贾小厂国际化的，是国家队赞助。公开资料对首次合作有 1969 与 1974 两说：1969/70 赛季，Gustav Thöni 在 Val d'Isère 拿下大回转世界杯首胜并最终赢得该赛季大回转水晶球；1974 年，ellesse 推出绗缝滑雪夹克，Thöni 又在圣莫里茨世锦赛包揽大回转与回转双金。由 Mario Cotelli 执教、Thöni 与 Piero Gros 领衔的意大利男子高山滑雪队，在 1974 年 1 月 7 日贝希特斯加登大回转包揽前五，从此被称为「蓝色雪崩」（Valanga Azzurra）；ellesse 也随这支队伍把意大利竞速雪服带向世界。",
+      "1980–1982 年是 ellesse 国家队赞助的巅峰：它同时为西德、意大利、瑞士、荷兰、比利时、卢森堡、挪威、加拿大、苏联与保加利亚共 10 支高山滑雪国家队提供比赛服。曾负责 Pentland 全球品牌业务的 David Pearson 回忆，正是这轮赞助让 ellesse 成为 70–80 年代最成功的滑雪品牌之一。名单中的卢森堡走出了 Marc Girardelli：他在 1988–89 赛季达到巅峰，1989 年夺得世界杯总冠军与世锦赛全能金牌（其世锦赛首金为 1987 年全能）。",
+      "1990 年代，ellesse 的国家队合作转向法国与斯洛文尼亚。1998 年长野冬奥会，法国选手 Jean-Luc Crétier 身穿 ellesse 夺得男子滑降金牌，为这段赞助史留下最醒目的奥运记忆。品牌并未就此停下：1974 年绗缝夹克、1975 年网球线与半网球标志、1980 年签约 Chris Evert 与 Guillermo Vilas、1983 年签约 15 岁的 Boris Becker，以及 1990 年代进入米兰设计博物馆展出的 Magic Air 恒温雪服，共同构成它把专业装备变成时尚符号的能力。",
+      "ellesse 也短暂进入 F1 赞助版图：品牌通史记载其与 Alain Prost、蒙特卡洛大奖赛及 1982 年意大利足球队场外服装的合作。需要明确的是，ellesse 并非 F1 防火赛车服制造商；它与赛车服文化的连接，在于把国家队、车手与赞助商组织成远距离可读的色块、徽标与贴片阵列——这套赛场视觉语法，与同期 F1 赛服形成了跨项目的呼应。"
     ],
     milestones: [
       { y: "1959", t: "Leonardo Servadio 在意大利创立 ellesse" },
       { y: "1967", t: "迁至佩鲁贾并设厂" },
-      { y: "1970s", t: "成为意大利国家滑雪队赞助商，Jet Ski Pants 问世" },
+      { y: "1969/70", t: "首次赞助意大利国家队（一说 1974）；Gustav Thöni 获大回转世界杯" },
+      { y: "1974", t: "绗缝滑雪夹克问世；Thöni 世锦赛大回转、回转双金；「蓝色雪崩」得名" },
       { y: "1975", t: "推出网球线，启用经典半网球标志" },
       { y: "1979", t: "参展巴黎蓬皮杜中心意大利设计展" },
-      { y: "1983", t: "签约 15 岁的 Boris Becker" }
+      { y: "1980–82", t: "同时为 10 支高山滑雪国家队提供比赛服" },
+      { y: "1980", t: "签约 Chris Evert 与 Guillermo Vilas，进一步拓展网球版图" },
+      { y: "1982", t: "与 Alain Prost、蒙特卡洛 F1 及意大利足球队场外服装合作" },
+      { y: "1983", t: "签约 15 岁的 Boris Becker" },
+      { y: "1989", t: "Marc Girardelli 获世界杯总冠军与世锦赛全能金牌" },
+      { y: "1998", t: "法国队 Jean-Luc Crétier 身穿 ellesse 夺长野冬奥男子滑降金牌" }
     ],
-    signature: ["Jet Ski Pants 滑雪裤", "外露 logo 设计", "半网球 + 雪板尖标志", "80s 拼色滑雪夹克"],
+    signature: ["Jet Ski Pants 滑雪裤", "外露 logo 设计", "1974 绗缝滑雪夹克", "半网球 + 雪板尖标志", "国家队赞助色块与胸前标识", "1990s Magic Air 恒温雪服"],
     "website": "https://ellesse.com/",
     "websiteLabel": "ellesse 官方站",
     "officialSource": "https://ellesse.com/pages/about-us",
-    "officialNote": "官网设有 About Us 品牌页，但正文以视觉叙事为主，未公开可逐条核对的编年史料；当前官方站以 Icons、Tennis、Loungewear 与 Sports Accessories 组织产品线，延续「运动与时尚共生」的定位。本站关于 1959 年 Leonardo Servadio 创立、Jet Ski Pants 与半网球标志的记述，依据品牌公开档案与博物馆藏品记录交叉核对，并以官网作为官方入口。",
+    "officialNote": "官网 About Us 以视觉叙事为主，未公开完整的国家队编年表；本站依据曾任 Pentland 全球品牌负责人 David Pearson 的一手赞助回忆、ellesse 品牌通史与 FIS 赛事记录交叉核对。可确认 1970 年代赞助意大利「蓝色雪崩」、1980 年代某一时期（品牌通史记为 1980–1982）同时服务 10 支国家队，以及 1990 年代转向法国、斯洛文尼亚队；首次合作年份存在 1969/1974 两说，赛事成就在正文中按 FIS 记录校正。",
     "officialLinks": [
-
+      {
+        "label": "David Pearson：Pentland 时期的 ellesse 赞助回忆",
+        "url": "https://www.davidcpearson.co.uk/blog.cfm?blogID=329"
+      },
+      {
+        "label": "ellesse 品牌通史：国家队、十国名单与 1998 长野",
+        "url": "https://karpatyfans.at.ua/publ/3-1-0-7"
+      },
+      {
+        "label": "FIS：Marc Girardelli 赛事纪录",
+        "url": "https://www.fis-ski.com/alpine-skiing/news/2018-19/50-years-marc-girardelli-fis-alpine-xlsqwfs0e38"
+      },
+      {
+        "label": "「蓝色雪崩」的 1974 年起点",
+        "url": "https://en.sportnews.bz/artikel/wintersport/ski-alpin/ein-mythos-wird-50-die-valanga-azzurra"
+      }
     ]
   },
   {
@@ -713,6 +736,9 @@ const CLASSICS = [
   { year: "1975", name: "连体滑雪服 / Total Look", brand: "BOGNER", cat: "ski", tag: "版型首创", desc: "Willy Bogner Jr. 首创连体滑雪服，提出把滑雪服与滑雪板当作整体设计的「整体外观」理念，与 F1 连体赛服共享同一套速度语法。" },
   { year: "1975", name: "Agostini 技术赛车服", brand: "Dainese", cat: "moto", tag: "冠军起点", desc: "Lino Dainese 为 15 次世界冠军 Giacomo Agostini 打造的首件技术赛车服：改良人体工学、加厚皮革与鲜明图形，开启彩色赛道服时代。" },
   { year: "1970s", name: "Jet Ski Pants", brand: "ellesse", cat: "ski", tag: "雪场时尚", desc: "加厚膝盖、加固缝线的喇叭滑雪裤，搭配外露 logo，成为意大利国家滑雪队与雪场潮流的双重标志。" },
+  { year: "1974", name: "ellesse 绗缝滑雪夹克", brand: "ellesse", cat: "ski", tag: "第二次设计突破", desc: "品牌通史将 1974 年视为 ellesse 的第二个设计节点：绗缝滑雪夹克把保暖、防护与更鲜明的时装轮廓结合，成为圣莫里兹、科蒂纳丹佩佐与都市街头共见的雪场时尚符号；其问世也与品牌深入赞助意大利高山滑雪国家队的阶段重合。" },
+  { year: "1980–82", name: "十国国家队比赛服", brand: "ellesse", cat: "ski", tag: "国家队赞助巅峰", desc: "ellesse 同时为西德、意大利、瑞士、荷兰、比利时、卢森堡、挪威、加拿大、苏联与保加利亚 10 支高山滑雪国家队提供比赛服。由外露商标、胸前徽标阵列与高对比色块组成的识别系统，让它在 1970–80 年代成为雪场能见度最高的品牌之一。" },
+  { year: "1998", name: "Jean-Luc Crétier 的长野滑降赛服", brand: "ellesse", cat: "ski", tag: "法国队 · 奥运金牌", desc: "1990 年代 ellesse 国家队合作转向法国与斯洛文尼亚；1998 年长野冬奥会，法国选手 Jean-Luc Crétier 身穿 ellesse 夺得男子滑降金牌，把这段跨国赞助史定格在奥运最高领奖台上。" },
   { year: "1978", name: "YZR500 Speed Block 涂装与皮衣", brand: "Yamaha", cat: "moto", tag: "视觉符号", desc: "Kenny Roberts 的 500cc 战车与连体皮衣把黄黑 Chain Block、白红 Speed Block 推向世界；他随后完成 1978–1980 年三连冠，让这套几何涂装成为雅马哈骑士的共同身份语言。", images: ["assets/img/classics/yamaha-yzr500-1978.jpg"], photoNote: "1978 年 Kenny Roberts 的 Yamaha YZR500 OW35K 黄黑 Speed Block 涂装实车。" },
   { year: "1984", name: "Eddie Lawson 的 Marlboro Yamaha 厂队皮衣", brand: "Yamaha", cat: "moto", tag: "红白年代", desc: "Eddie Lawson 驾驶 Yamaha YZR500 夺得 500cc 世界冠军时期的代表性红白厂队涂装。连体皮衣以主赞助商色块、胸前贴片阵列与车队徽标组织视觉，是 1980 年代烟草赞助黄金期最具辨识度的机车服样式之一。" },
   { year: "1988", name: "Eddie Lawson 三冠王赛季队服", brand: "Yamaha", cat: "moto", tag: "冠军标本", desc: "Lawson 在 1984、1986、1988 年三夺 500cc 世界冠军；这一时期的 Yamaha 队服延续红白主色与赞助贴片布局，和 Speed Block 皮衣共同构成雅马哈 Vintage 赛道服的两大收藏方向。" },
@@ -739,9 +765,9 @@ const TIMELINE = [
   { year: "1913–1953", title: "拉链、Perfecto 与《飞车党》", tag: "moto", desc: "拉链夹克成熟，Schott Perfecto 618 经好莱坞银幕定格为机车反叛文化的图腾。" },
   { year: "1950s", title: "连体皮衣与尼龙雪服", tag: "origin", desc: "1950 年 Geoff Duke 在曼岛 TT 穿连体皮衣；1952 年 phenix 创立、Colmar Colò 赛服夺冬奥金牌；1955 年 phenix 首件尼龙雪服问世。" },
   { year: "1959–1965", title: "日本厂牌登上世界赛场", tag: "origin", desc: "ellesse 创立；本田 1959 首战曼岛 TT、1964 进入 F1、1965 墨西哥站夺 F1 首胜；雅马哈 1961 首登世界 GP。" },
-  { year: "1970s", title: "功能与时尚合流", tag: "ski", desc: "成套与连体滑雪服普及，ellesse Jet Ski Pants 外露 logo；1975 年 FIA 首次规定 F1 赛服须防火；phenix 1979 率先使用 Gore-Tex。" },
+  { year: "1970s", title: "功能与时尚合流", tag: "ski", desc: "成套与连体滑雪服普及，ellesse Jet Ski Pants 外露 logo，1974 年绗缝夹克问世并随意大利「蓝色雪崩」走向国际；1975 年 FIA 首次规定 F1 赛服须防火；phenix 1979 率先使用 Gore-Tex。" },
   { year: "1976–1979", title: "劳达火灾与 Nomex 时代", tag: "f1", desc: "1976 年纽博格林火灾事故推动芳纶防火服普及，1979 年五层 Nomex 赛服登场，安全防护成为 F1 装备核心。" },
-  { year: "1980s", title: "霓虹、色块与赞助贴片", tag: "ski", desc: "FILA 1981 年推出 SNOW TIME 专业滑雪系列；F1 赛服与连体雪服共享高饱和荧光色块、斜切拼贴与胸前矩形贴片；phenix FORMULA、Bogner Formula W 与 ellesse 把雪场变成时尚舞台。" },
+  { year: "1980s", title: "霓虹、色块与赞助贴片", tag: "ski", desc: "FILA 1981 年推出 SNOW TIME；ellesse 在 1980–82 年同时为 10 支高山滑雪国家队提供比赛服，与 F1 赛服共享高饱和色块、斜切拼贴与胸前贴片的赛场识别语言；phenix FORMULA 与 Bogner Formula W 把雪场变成时尚舞台。" },
   { year: "1990s", title: "驼峰、滑块与日本中古黄金期", tag: "moto", desc: "MotoGP 皮衣加入背部驼峰与膝部滑块；Alberto Tomba 身着 FILA 比赛服成为阿尔卑斯赛场标志；ASICS 黑银滑雪服、phenix 与 Goldwin 的 90 年代机能装备成为今日复古收藏热点。" },
   { year: "1995–2018", title: "气囊进入赛道", tag: "moto", desc: "1995 年 Lino Dainese 画下 D-air® 雏形，2000 年展示原型，2007 年瓦伦西亚首次赛场触发；2009 年 Alpinestars Tech-Air® 登陆 MotoGP；2018 年 FIM 强制 MotoGP 赛车服配备气囊。" },
   { year: "2020s", title: "跨界与体系化", tag: "f1", desc: "FIA 8856-2018 提升防火标准；Alpinestars RSRV、F1 × 时装联名、Perfect Moment × Alpine F1 让赛车服语言彻底进入日常与雪场。" }
@@ -749,6 +775,49 @@ const TIMELINE = [
 
 /* ===== 文化专栏 ===== */
 const ESSAYS = [
+  {
+    id: "ellesse-national-teams",
+    title: "一支箭头的国际路线：ellesse 与国家队滑雪服（1969–1998）",
+    subtitle: "从佩鲁贾裁缝铺、意大利「蓝色雪崩」到十国国家队与长野金牌",
+    date: "2026-12-29",
+    readTime: "9 分钟",
+    tags: ["ellesse", "滑雪服", "国家队", "赞助文化", "Valanga Azzurra"],
+    excerpt: "ellesse 的国际化不是从网球或时装周开始，而是从雪道上的国家队队服开始：先是意大利「蓝色雪崩」，随后是 1980–82 年同时赞助 10 支高山滑雪国家队，再到 1998 年长野冬奥法国队的滑降金牌。",
+    content: `
+      <p>如果把滑雪服史看作一部国际迁徙史，ellesse 的路线尤其清晰：它从意大利佩鲁贾的一间裁缝铺出发，先穿上意大利国家队的赛道，再进入十支国家的雪场，最后在 1998 年长野冬奥会随法国选手登上最高领奖台。一支斜向的「箭头」标志，也因此成为 1970–90 年代高山滑雪最醒目的视觉记忆之一。</p>
+      <h2>起源：一支箭头的第一次国际亮相</h2>
+      <p>1959 年，Leonardo Servadio 创立 ellesse；1967 年公司迁至佩鲁贾并设厂。真正推动它国际化的，是 1970 年代与意大利高山滑雪国家队的合作。关于首次赞助年份，公开资料有 <strong>1969</strong> 与 <strong>1974</strong> 两说：1969/70 赛季，Gustav Thöni 在 Val d'Isère 赢得大回转世界杯首胜，并最终拿下该赛季大回转水晶球；1974 年，ellesse 推出绗缝滑雪夹克，Thöni 又在圣莫里茨世锦赛包揽大回转与回转双金。</p>
+      <p>由 Mario Cotelli 执教、Thöni 与 Piero Gros 领衔的意大利男子高山滑雪队，在 <strong>1974 年 1 月 7 日</strong>的贝希特斯加登大回转中包揽前五。这个场面被永久称为「<strong>蓝色雪崩</strong>」（Valanga Azzurra，资料中也常误拼为 Azzura）。它让意大利竞速雪服的色块、标识与贴身剪裁成为世界雪场的新坐标，也让 ellesse 从一家地方工厂变成国际赛场上的可见品牌。</p>
+      <h2>巅峰：1980–1982，十支国家队同时上场</h2>
+      <p>1980 年代初是 ellesse 与国家队的「蜜月期」。品牌通史将十国赞助的时间明确记为 <strong>1980–1982</strong>；David Pearson 的回忆则概括为「1980 年代某一时期」。两种说法并不矛盾：它描述的是同一轮覆盖多个大洲高山滑雪强队的赞助网络。</p>
+      <dl class="spec-table">
+        <div class="spec-row"><dt>西欧</dt><dd>西德、意大利、瑞士、荷兰、比利时、卢森堡</dd></div>
+        <div class="spec-row"><dt>北欧</dt><dd>挪威</dd></div>
+        <div class="spec-row"><dt>北美</dt><dd>加拿大</dd></div>
+        <div class="spec-row"><dt>东欧</dt><dd>苏联、保加利亚</dd></div>
+      </dl>
+      <blockquote>
+        <p>「In the 1970s it sponsored the Valanga Azzurra, the Italian national ski team … At one point in the 1980s it was the official supplier to 10 national ski teams.」</p>
+        <p>—— David Pearson，曾任 Pentland 全球品牌负责人，负责 Speedo、ellesse 与 Berghaus 等品牌</p>
+      </blockquote>
+      <p>这轮赞助的商业意义不止于「让更多人看见」。当一支队伍穿上统一的 ellesse 比赛服，品牌标识、胸前徽章阵列与高对比色块就会在高速滑行、电视转播和终点照片中反复出现；它把<strong>功能装备</strong>变成了一套可远距离读取的<strong>国家与品牌身份系统</strong>。这与同期 F1 赛服依靠色块、号码和赞助贴片建立视觉识别的逻辑高度相似。</p>
+      <h2>卢森堡的例外：Marc Girardelli</h2>
+      <p>十国名单中的卢森堡，走出了 1980 年代最全能的滑雪选手之一 Marc Girardelli。他 1976 年起代表卢森堡参赛，1987 年首夺世锦赛全能金牌，1989 年在 Vail 再夺全能金牌，并在 1988–89 赛季末赢得世界杯总冠军。一些品牌通史把这段经历简写为「1988、1989 年两夺世界冠军」；更精确的表述是：<strong>1989 年世界杯总冠军 + 世锦赛全能冠军</strong>，其世锦赛首金则来自 1987 年。</p>
+      <h2>九十年代：从法国、斯洛文尼亚到长野金牌</h2>
+      <p>意大利本土的赞助体系告一段落后，ellesse 的国家队合作转向<strong>法国与斯洛文尼亚</strong>。1998 年长野冬奥会，法国选手 <strong>Jean-Luc Crétier</strong> 身穿 ellesse 夺得男子滑降金牌。这是品牌国家队赞助史上最具体、最不可替代的一枚奥运记忆：一件雪服不仅参与塑造视觉风格，也真正伴随车手站上最高领奖台。</p>
+      <h2>它和 F1 赛车服有什么关系？</h2>
+      <p>ellesse 并非 F1 防火赛车服制造商，但品牌通史记载它曾与 Alain Prost、蒙特卡洛大奖赛及 1982 年意大利足球队场外服装合作。它与赛车服文化的连接，不是防火芳纶技术，而是<strong>赞助时代的视觉语法</strong>：外露 logo、国家队色块、胸前贴片、号码与徽标阵列，都在高速运动中解决同一个问题——让观众在一瞬间认出「谁穿着什么」。</p>
+      <p>这也是为什么 ellesse 会出现在本站的「机车服文化志」里：从滑雪国家队到 F1 围场，再到今日 Vintage 雪服收藏，速度装备的审美从来不止由材料决定，也由谁穿着它、在哪个镜头前被看见决定。</p>
+      <h2>史料校注与来源</h2>
+      <ul>
+        <li><a href="https://ellesse.com/pages/about-us" target="_blank" rel="noopener noreferrer">ellesse 官网 About Us</a>：确认品牌官方定位与产品线，但未公开完整国家队编年表。</li>
+        <li><a href="https://www.davidcpearson.co.uk/blog.cfm?blogID=329" target="_blank" rel="noopener noreferrer">David Pearson · Sponsorship</a>：曾任 Pentland 全球品牌负责人，一手回忆 ellesse 赞助 Valanga Azzurra 与十国国家队，是十国名单最直接的来源。</li>
+        <li><a href="https://karpatyfans.at.ua/publ/3-1-0-7" target="_blank" rel="noopener noreferrer">ellesse 品牌通史（karpatyfans 转载）</a>：记载 1974 年绗缝夹克、1980–1982 十国名单、1990 年代法国/斯洛文尼亚队与 1998 年 Crétier 金牌。</li>
+        <li><a href="https://www.fis-ski.com/alpine-skiing/news/2018-19/50-years-marc-girardelli-fis-alpine-xlsqwfs0e38" target="_blank" rel="noopener noreferrer">FIS · 50 years Marc Girardelli</a>：校正 Girardelli 的世界杯与世锦赛冠军年份。</li>
+        <li><a href="https://en.sportnews.bz/artikel/wintersport/ski-alpin/ein-mythos-wird-50-die-valanga-azzurra" target="_blank" rel="noopener noreferrer">Sportnews.bz · A myth turns 50: The Valanga Azzurra</a>：确认「蓝色雪崩」得名于 1974 年 1 月 7 日贝希特斯加登大回转。</li>
+      </ul>
+    `
+  },
   {
     id: "phenix-line300-jean-alesi",
     title: "Vintage 90s PHENIX LINE300：让·阿莱西的 F1 赛车线雪服",
