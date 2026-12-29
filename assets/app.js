@@ -96,7 +96,7 @@
     const images = item.images || [];
     const gallery = images.length
       ? '<div class="classic-gallery' + (images.length === 1 ? ' single' : '') + '">' + images.map(function (src, index) {
-          const c = PHOTO_CREDITS[src] || {};
+          const c = (typeof PHOTO_CREDITS !== "undefined" && PHOTO_CREDITS[src]) || {};
           const caption = c.caption || (item.name + ' 参考影像 ' + (index + 1));
           const credit = [c.author, c.license].filter(Boolean).join(' · ');
           const titleHtml = c.page

@@ -446,7 +446,7 @@ const MORE_BRANDS = [
   { name: "PUMA Motorsport", year: "2004", country: "德国", note: "自 2004 年起成为 Scuderia Ferrari F1 车队官方服装伙伴，2025 年迎来合作二十周年，为法拉利车手打造 Nomex 防火赛服，同时把跃马红、白线与复古赛车夹克推向街头。", lines: ["f1"] }
 ];
 
-/* ===== 经典款式真实影像来源（Wikimedia Commons 开放授权） =====
+/* ===== 经典款式真实影像来源（Wikimedia Commons 开放授权） ===== */
 const PHOTO_CREDITS = {
   "assets/img/classics/schott-613-70s.jpg": { caption: "1970 年代 Schott Perfecto 613 实物", author: "Crippe / Zeus Cervas", license: "Public domain", page: "https://commons.wikimedia.org/wiki/File:70s_Schott_613.jpg" },
   "assets/img/classics/schott-613-new.jpg": { caption: "Schott Perfecto 613 斜拉链机车夹克实物", author: "Crippe", license: "Public domain", page: "https://commons.wikimedia.org/wiki/File:New_613_Schott_Perfecto.jpg" },
