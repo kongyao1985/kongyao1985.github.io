@@ -93,14 +93,28 @@
   }
 
   function classicItem(item) {
-    const gallery = item.images && item.images.length
-      ? '<div class="classic-gallery">' + item.images.map(function (src, index) {
-          return '<img src="' + esc(src) + '" alt="' + esc(item.name) + ' 藏品图 ' + (index + 1) + '" loading="lazy">';
-        }).join("") + '</div>'
+    const images = item.images || [];
+    const gallery = images.length
+      ? '<div class="classic-gallery' + (images.length === 1 ? ' single' : '') + '">' + images.map(function (src, index) {
+          const c = PHOTO_CREDITS[src] || {};
+          const caption = c.caption || (item.name + ' 参考影像 ' + (index + 1));
+          const credit = [c.author, c.license].filter(Boolean).join(' · ');
+          const titleHtml = c.page
+            ? '<a href="' + esc(c.page) + '" target="_blank" rel="noopener noreferrer" title="查看原始文件与授权说明">' + esc(caption) + '</a>'
+            : esc(caption);
+          return '<figure class="classic-photo">' +
+            '<a class="classic-photo-link" href="' + esc(src) + '" target="_blank" rel="noopener noreferrer" title="点击查看大图">' +
+            '<img src="' + esc(src) + '" alt="' + esc(caption) + '" loading="lazy"></a>' +
+            '<figcaption>' + titleHtml + (credit ? '<span class="photo-credit">' + esc(credit) + ' · 网页压缩版</span>' : '') + '</figcaption>' +
+            '</figure>';
+        }).join('') + '</div>'
+      : '';
+    const note = item.photoNote
+      ? '<p class="classic-photo-note">' + esc(item.photoNote) + '</p>'
       : '';
     return '<article class="classic-item"><div class="classic-year">' + esc(item.year) + '</div>' +
       '<div class="classic-info"><h3>' + esc(item.name) + '</h3><p>' + esc(item.desc) + '</p></div>' +
-      '<div class="classic-meta">' + tagsHtml([item.brand, item.tag], true) + '</div>' + gallery + '</article>';
+      '<div class="classic-meta">' + tagsHtml([item.brand, item.tag], true) + '</div>' + gallery + note + '</article>';
   }
 
   function essayCard(e) {
@@ -322,7 +336,7 @@
         <div class="panel-header">
           <span class="panel-kicker">ICONIC SUITS · 1950s — 2020s</span>
           <h1>经典赛车服与机车服</h1>
-          <p>每一件代表性装备背后，都对应着一次材料、法规或审美上的转折。</p>
+          <p>每一件代表性装备背后，都对应着一次材料、法规或审美上的转折。条目配图取自真实历史照片、车手穿着、藏品实物与同期服装广告，逐张标注来源与授权。</p>
         </div>
         <div class="category-switch">
           ${cats.map(function (c) {
