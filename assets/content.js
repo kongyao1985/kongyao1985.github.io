@@ -177,7 +177,21 @@ const BRANDS = [
       { y: "1993", t: "开始长期赞助挪威高山滑雪队" },
       { y: "2024", t: "成为瑞典高山滑雪队官方服装伙伴" }
     ],
-    signature: ["FORMULA 竞速雪服线", "1955 首件尼龙滑雪服", "Dhaulagiri 高海拔羽绒", "ALK 都市机能支线"]
+    signature: ["FORMULA 竞速雪服线", "1955 首件尼龙滑雪服", "Dhaulagiri 高海拔羽绒", "ALK 都市机能支线"],
+    "website": "https://phenix.jp/",
+    "websiteLabel": "phenix 日本官网",
+    "officialSource": "https://phenix.jp/brand/phenix/",
+    "officialNote": "官网将 phenix 定义为 1952 年诞生于日本的纯粹日本滑雪品牌：1955 年率先把当时最新的尼龙引入滑雪服，并以「素材（Material）、科技（Technology）、设计性（Design）」三要素的高次元融合，以及日本缝制工艺、持续的功能开发与严苛的产品实验，支撑「追求并传递雪上活动的乐趣（Pursuing and Delivering the PLEASURE OF SNOW ACTIVITIES）」这一 70 年不变的品牌目标。官网把 FORMULA 定位为「定义优美滑行、实现堂皇 riding、最大化视觉表现与机动力」的高性能雪服线，并另列 ALPINE DIVERSITY、GRACE、GELENDE 三条支线；官方英文 HISTORY 还记有 1954 年采用东丽尼龙、1971 年推出 W-Andock 滑雪裤、1977 年成为日本滑雪联盟官方供应商、2006 年发布「The Phenix Statement」。",
+    "officialLinks": [
+      {
+        "label": "品牌页（日文）",
+        "url": "https://phenix.jp/brand/phenix/"
+      },
+      {
+        "label": "官方历史年表（英文）",
+        "url": "https://phenixski.com/pages/history"
+      }
+    ]
   },
   {
     id: "gw-sport",
@@ -204,7 +218,21 @@ const BRANDS = [
       { y: "2020", t: "推出都市摩托灵感线 gwmaverick" },
       { y: "2023", t: "整合为 GOLDWIN MOTORCYCLE" }
     ],
-    signature: ["GW-SPORT 红色尼龙骑行夹克", "Euro 系列", "HEAVYDUTY 系列", "C.A.S.E. 设计理念"]
+    signature: ["GW-SPORT 红色尼龙骑行夹克", "Euro 系列", "HEAVYDUTY 系列", "C.A.S.E. 设计理念"],
+    "website": "https://www.goldwin.co.jp/",
+    "websiteLabel": "Goldwin 官网（母品牌）",
+    "officialSource": "https://about.goldwin.co.jp/eng/about/company",
+    "officialNote": "官网企业信息显示 Goldwin Inc. 正式设立于 1951 年 12 月 22 日，登记地址在日本富山县小矢部市，东京总部位于南青山；集团把滑雪、户外与摩托车装备统一整合运营。GW SPORT 自 1983 年以越野摩托为核心创立，2023 秋冬起并入母品牌以 GOLDWIN MOTORCYCLE 之名继续运营，官网不再单列 GW SPORT 独立站，骑行装备归入 Goldwin 官网的 Motorcycle 分类。",
+    "officialLinks": [
+      {
+        "label": "Goldwin 企业信息（英文）",
+        "url": "https://about.goldwin.co.jp/eng/about/company"
+      },
+      {
+        "label": "Goldwin Global",
+        "url": "https://eu.goldwin.global/"
+      }
+    ]
   },
   {
     id: "yamaha",
@@ -236,7 +264,21 @@ const BRANDS = [
       { y: "1990–92", t: "Wayne Rainey 实现 500cc 三连冠" },
       { y: "2005", t: "50 周年纪念速度方块涂装" }
     ],
-    signature: ["Speed Block 速度方块", "Chain Block 黄黑涂装", "Marlboro Yamaha 红白厂队服", "YZR500 / YZR-M1", "Kenny Roberts 与 Eddie Lawson 时代皮衣"]
+    signature: ["Speed Block 速度方块", "Chain Block 黄黑涂装", "Marlboro Yamaha 红白厂队服", "YZR500 / YZR-M1", "Kenny Roberts 与 Eddie Lawson 时代皮衣"],
+    "website": "https://global.yamaha-motor.com/",
+    "websiteLabel": "Yamaha Motor 全球官网",
+    "officialSource": "https://global.yamaha-motor.com/about/philosophy/",
+    "officialNote": "官网企业理念为「Kando Creating Company —— 以超越期待的产品与服务创造感动（Creating kando with products and services that exceed your expectations）」，行动纲领包括「Acting with Speed（迅速行动）」「Spirit of Challenge（挑战精神）」「Persistence（坚持到底）」，品牌口号为「Revs your Heart」。官网对音叉商标的官方释义是三支音叉象征制造、营销与技术的结合，今天也延伸为「顾客、社会、个人」；这种以机械与感动并重的表述，正是 Speed Block 涂装与厂队皮衣能成为骑士身份符号的企业底色。",
+    "officialLinks": [
+      {
+        "label": "企业理念",
+        "url": "https://global.yamaha-motor.com/about/philosophy/"
+      },
+      {
+        "label": "About Us",
+        "url": "https://global.yamaha-motor.com/about/"
+      }
+    ]
   },
   {
     id: "honda",
@@ -263,7 +305,21 @@ const BRANDS = [
       { y: "1980s–", t: "MotoGP 厂队与红白赛车服体系成型" },
       { y: "2026", t: "HRC 与 Mizuno 开启队服合作" }
     ],
-    signature: ["RA272 墨西哥站涂装", "Repsol Honda 连体皮衣", "HRC 红白厂队视觉", "Honda × PHYPS 联名骑行服"]
+    signature: ["RA272 墨西哥站涂装", "Repsol Honda 连体皮衣", "HRC 红白厂队视觉", "Honda × PHYPS 联名骑行服"],
+    "website": "https://global.honda/",
+    "websiteLabel": "Honda 全球官网",
+    "officialSource": "https://global.honda/en/motorsports/",
+    "officialNote": "官网 Motorsports 页强调「Honda 始终挑战看似不可能的目标，把赛车运动当作培养人才与锤炼技术的训练场，亲手在最前线磨炼技术」，并回溯 1954 年发表「参加曼岛 TT 宣言」这一源头；F1 官方档案完整记录自 1964 年首秀以来的赛车、引擎、车手与车队历史。企业口号「The Power of Dreams」与「Honda Sports Challenge」则把挑战精神从赛道延伸到整体品牌表达。",
+    "officialLinks": [
+      {
+        "label": "Motorsports",
+        "url": "https://global.honda/en/motorsports/"
+      },
+      {
+        "label": "Corporate Profile",
+        "url": "https://global.honda/en/about/profile.html"
+      }
+    ]
   },
   {
     id: "ellesse",
@@ -290,7 +346,14 @@ const BRANDS = [
       { y: "1979", t: "参展巴黎蓬皮杜中心意大利设计展" },
       { y: "1983", t: "签约 15 岁的 Boris Becker" }
     ],
-    signature: ["Jet Ski Pants 滑雪裤", "外露 logo 设计", "半网球 + 雪板尖标志", "80s 拼色滑雪夹克"]
+    signature: ["Jet Ski Pants 滑雪裤", "外露 logo 设计", "半网球 + 雪板尖标志", "80s 拼色滑雪夹克"],
+    "website": "https://ellesse.com/",
+    "websiteLabel": "ellesse 官方站",
+    "officialSource": "https://ellesse.com/pages/about-us",
+    "officialNote": "官网设有 About Us 品牌页，但正文以视觉叙事为主，未公开可逐条核对的编年史料；当前官方站以 Icons、Tennis、Loungewear 与 Sports Accessories 组织产品线，延续「运动与时尚共生」的定位。本站关于 1959 年 Leonardo Servadio 创立、Jet Ski Pants 与半网球标志的记述，依据品牌公开档案与博物馆藏品记录交叉核对，并以官网作为官方入口。",
+    "officialLinks": [
+
+    ]
   },
   {
     id: "fila",
@@ -320,7 +383,21 @@ const BRANDS = [
       { y: "2004", t: "成为意大利国家滑雪队官方合作伙伴" },
       { y: "2026", t: "米兰冬奥为多国代表队提供装备，发布 4810 凌峰科技体系" }
     ],
-    signature: ["1981 SNOW TIME 滑雪系列", "Tomba 年代比赛服", "红白蓝竖条纹", "4810 凌峰雪壳"]
+    signature: ["1981 SNOW TIME 滑雪系列", "Tomba 年代比赛服", "红白蓝竖条纹", "4810 凌峰雪壳"],
+    "website": "https://www.fila.com/",
+    "websiteLabel": "FILA 全球官网",
+    "officialSource": "https://www.fila.com.hk/pages/fila-brand-story",
+    "officialNote": "FILA 官网「品牌故事」把 1911 年比耶拉家族纺织、1972 年字母 f 商标、1973 年进入运动服饰与 1981 年 SNOW TIME 串联成一条百年线；官方中国香港站现设有独立的 FILA Athletics Collection / SKI 分类与 HERITAGE 系列，说明滑雪装备仍是品牌的正式产品线之一。本站据此把 FILA 归入滑雪服谱系，并保留「与 F1 赛车服共享竞速视觉语法、但并非 F1 赛服制造商」的界定。",
+    "officialLinks": [
+      {
+        "label": "品牌故事（中国香港官网）",
+        "url": "https://www.fila.com.hk/pages/fila-brand-story"
+      },
+      {
+        "label": "FILA 中国官网",
+        "url": "https://www.fila.cn/"
+      }
+    ]
   },
   {
     id: "asics",
@@ -336,17 +413,27 @@ const BRANDS = [
     summary: "鬼冢喜八郎 1949 年创立，1977 年三公司合并成立 ASICS。早期即涉足滑雪服与跳台滑雪鞋，1990 年代黑银配色滑雪套装如今是复古雪服市场的高辨识度藏品。",
     story: [
       "1949 年，鬼冢喜八郎在神户创立鬼冢株式会社，1950 年推出首款篮球鞋；早期业务除鞋类外还延伸到登山用品、钓鱼服与滑雪服。1977 年，鬼冢与 GTO、JELENK 合并成立 ASICS 公司，名称取自拉丁格言「Anima Sana In Corpore Sano」（健全的精神寓于强健的体魄）。",
-      "在冬季运动线上，ASICS 1972 年推出跳台滑雪鞋，1989 年速滑名将 Johan Olav Koss 穿着 ASICS 速滑服夺冠；进入 1990 年代，品牌推出黑银拼色、带帽外套配吊带裤的成套滑雪服，把流线型竞速剪裁与金属感色块结合，成为今天日本中古雪服市场里辨识度极高的「90s ASICS SKI」风格。",
+      "在冬季运动线上，ASICS 1972 年推出跳台滑雪鞋，1994 年挪威速滑名将 Johan Olav Koss 穿着 ASICS 速滑服在利勒哈默尔冬奥夺得 1500、5000、10000 米三金；进入 1990 年代，品牌推出黑银拼色、带帽外套配吊带裤的成套滑雪服，把流线型竞速剪裁与金属感色块结合，成为今天日本中古雪服市场里辨识度极高的「90s ASICS SKI」风格。",
       "注：常见品牌名录中并无名为「ascia」的赛车/滑雪服厂商，此处按拼写与品类语境对应为 ASICS；若你指的是另一特定品牌，欢迎补充更正。"
     ],
     milestones: [
       { y: "1949", t: "鬼冢喜八郎在神户创立鬼冢株式会社" },
       { y: "1972", t: "推出首款跳台滑雪鞋" },
       { y: "1977", t: "合并成立 ASICS Corporation" },
-      { y: "1989", t: "Johan Olav Koss 穿 ASICS 速滑服夺金" },
+      { y: "1994", t: "Johan Olav Koss 穿 ASICS 速滑服在利勒哈默尔冬奥夺三金" },
       { y: "1990s", t: "黑银拼色滑雪套装成为复古经典" }
     ],
-    signature: ["90s 黑银滑雪套装", "1972 跳台滑雪鞋", "速滑竞速服", "ASICS SKI 中古线"]
+    signature: ["90s 黑银滑雪套装", "1972 跳台滑雪鞋", "速滑竞速服", "ASICS SKI 中古线"],
+    "website": "https://www.asics.com/",
+    "websiteLabel": "ASICS 官方站",
+    "officialSource": "https://corp.asics.com/en/about_asics/history",
+    "officialNote": "ASICS 官方企业史确认：1949 年鬼冢喜八郎在神户创立 ONITSUKA Shokai 并改组为株式会社；1977 年 ONITSUKA、GTO、JELENK 三公司平等合并成立 ASICS Corporation，名称与哲学同源于拉丁格言「Anima Sana In Corpore Sano（健全的精神寓于强健的体魄）」，首句企业口号为「Sport: the Universal Language」，2007 年起改为「Sound Mind, Sound Body」，2017 年提出「I MOVE ME」。冬季装备方面，官方史明确记载前身 GTO 的 Teranishi Genzo Trading 经营登山用品、钓鱼服与滑雪服，1972 年推出首款跳台滑雪鞋，1994 年挪威选手 Johan Olav Koss 穿着 ASICS 速滑服在利勒哈默尔冬奥夺得 1500、5000、10000 米三金。",
+    "officialLinks": [
+      {
+        "label": "企业史（英文）",
+        "url": "https://corp.asics.com/en/about_asics/history"
+      }
+    ]
   },
   {
     id: "alpinestars",
@@ -375,7 +462,14 @@ const BRANDS = [
       { y: "2005–06", t: "Fernando Alonso 穿全套装备连夺 F1 世界冠军" },
       { y: "2009", t: "Tech-Air® 气囊系统登陆 MotoGP" }
     ],
-    signature: ["Tech-Air® 电子气囊", "F1 Nomex 防火赛服", "MotoGP 袋鼠皮连体服", "RSRV 生活方式支线"]
+    signature: ["Tech-Air® 电子气囊", "F1 Nomex 防火赛服", "MotoGP 袋鼠皮连体服", "RSRV 生活方式支线"],
+    "website": "https://www.alpinestars.com/",
+    "websiteLabel": "Alpinestars 官网",
+    "officialSource": "https://www.alpinestars.com/pages/about-alpinestars",
+    "officialNote": "官网 About Us 以「1963 | THE BEGINNING」开篇：Sante Mazzarolo 带着三代皮革工艺与十年运动鞋设计经验创立品牌；1965 年做出首款专用越野摩托靴，1973 年 Roger De Coster 评价「Alpinestars 把品质与防护放在第一位」，1984 年 GP Pro 首次在公路赛靴上使用塑料护甲，1992 年 Tech 7 以合成聚合物替代皮革作主材。官方年表还记录 2000 年启动无线电子气囊研发、2003 年把数据记录仪装进皮衣背部驼峰、2009 年 Tech-Air 登陆 MotoGP、2012 年包揽 MotoGP / Moto2 / Moto3 三个级别总冠军，以及 2023 年品牌 60 周年。",
+    "officialLinks": [
+
+    ]
   },
   {
     id: "dainese",
@@ -404,7 +498,21 @@ const BRANDS = [
       { y: "2011", t: "D-air® racing 面向公众发售" },
       { y: "2018", t: "FIM 强制 MotoGP 赛车服配备气囊" }
     ],
-    signature: ["D-air® 电子气囊", "1975 Agostini 技术赛服", "T-Age 金圆规奖连体服", "首块背护板（1979）"]
+    signature: ["D-air® 电子气囊", "1975 Agostini 技术赛服", "T-Age 金圆规奖连体服", "首块背护板（1979）"],
+    "website": "https://www.dainese.com/",
+    "websiteLabel": "DAINESE 官网",
+    "officialSource": "https://www.dainese.com/us/en/history.html",
+    "officialNote": "官网以「INSPIRED BY HUMANS / PROTECTION TO DARE —— TO ADVOCATE AND DELIVER SAFETY IN DYNAMIC SPORTS」概括品牌：把摩托赛事积累的防护经验延伸至高山滑雪、山地车、帆船乃至国际空间站重力负荷模拟服；并称其 D-air® 是世界首套无需车载传感器、可超快速展开的摩托气囊赛服与夹克系统。官方 1968–1979 年表补充：1968 年 20 岁的 Lino Dainese 骑 Vespa 赴伦敦看见 Ton-Up 骑手皮衣后立志研发防护装备；1972 年在维琴察 Molvena 创立，首件产品是越野摩托裤；1974 年引入牛皮加弹力嵌片剪裁并开启技术赞助，首位签约车手为 Dieter Braun；1979 年与 Barry Sheene 合作、由 Marc Sadler 设计出史上首块背护板。",
+    "officialLinks": [
+      {
+        "label": "品牌历史",
+        "url": "https://www.dainese.com/us/en/history.html"
+      },
+      {
+        "label": "1968–1979 年表",
+        "url": "https://www.dainese.com/us/en/the-dainese-story/1968-1979.html"
+      }
+    ]
   },
   {
     id: "schott",
@@ -432,7 +540,14 @@ const BRANDS = [
       { y: "2003", t: "推出 1928 原版 D-pocket 75 周年复刻" },
       { y: "2028", t: "Perfecto® 诞生 100 周年" }
     ],
-    signature: ["Perfecto® 613 One Star", "Perfecto® 618 / 618HH", "Perfecto® 118 牛皮版", "D-pocket 与不对称斜拉链"]
+    signature: ["Perfecto® 613 One Star", "Perfecto® 618 / 618HH", "Perfecto® 118 牛皮版", "D-pocket 与不对称斜拉链"],
+    "website": "https://www.schottnyc.com/",
+    "websiteLabel": "Schott NYC 官网",
+    "officialSource": "https://www.schottnyc.com/pages/story",
+    "officialNote": "官网 Story 以「One family. One city. One century of craftsmanship.」开篇，确认 1913 年俄国移民之子 Irving 与 Jack Schott 在曼哈顿下东区地下室缝制雨衣起家；1915 年 Irving 以最爱的古巴雪茄为顶级皮夹克命名 Perfecto®，1928 年推出售价 5.50 美元、不对称斜拉链的首件现代机车皮衣。官网强调品牌至今仍由家族拥有与经营、许多服装仍在美国制造，五金件可修不换，理念是「clothing should earn its wear（衣物应当经得起穿着）」；1953–54 年《飞车党》之后皮衣一度被全美多所学校禁用，1970 年代 Ramones 与 Bruce Springsteen《Born to Run》封面又让 Perfecto® 成为朋克与蓝领摇滚的共同制服，2028 年将迎来诞生 100 周年。",
+    "officialLinks": [
+
+    ]
   },
   {
     id: "bogner",
@@ -461,19 +576,93 @@ const BRANDS = [
       { y: "1986", t: "运动电影《冰与火》上映" },
       { y: "1992", t: "德国队服启用标志性火焰纹" }
     ],
-    signature: ["Formula W 彩色 W 条纹", "1975 连体滑雪服", "B 字拉链头", "DSV 德国队服与火焰纹"]
+    signature: ["Formula W 彩色 W 条纹", "1975 连体滑雪服", "B 字拉链头", "DSV 德国队服与火焰纹"],
+    "website": "https://www.bogner.com/",
+    "websiteLabel": "BOGNER 官网",
+    "officialSource": "https://www.bogner.com/en-us/s/history/71.html",
+    "officialNote": "官网 History 以「A True Sports Fashion Pioneer」定调，把 1932 年 Willy Bogner Sr. 创立的滑雪板、装备与挪威针织品进口生意，与 1948 年 Maria Bogner 的弹力踩脚裤（后被词典收作「Bogners」）、1955 年 B 字拉链头、1971 年 Willy Bogner Jr. 自研尼龙混纺的 Formula W 首个滑雪系列连成一条「运动时尚先驱」主线；1989 年推出 FIRE+ICE，2020 年 Taylor Swift 穿经典滑雪连体服登上 Variety 封面，2023 年在慕尼黑举办 Maria23 致敬秀、2024 年在崇礼万龙滑雪场举办 Snow Grand Show，强调 90 余年「对运动与时尚的热情」。",
+    "officialLinks": [
+
+    ]
   }
 ];
 
 /* ===== 延伸品牌（谱系补充） ===== */
 const MORE_BRANDS = [
-  { name: "Lewis Leathers", year: "1892", country: "英国", note: "英国最古老的机车皮衣品牌，前身 D. Lewis 从男装与飞行服转向摩托装备；1958 年推出 Lightning No.391，成为 Café Racer、Rockers 与朋克乐队的共同制服，2012 年起与 Comme des Garçons 的涂鸦标语联名轰动时装圈。", lines: ["moto"] },
-  { name: "Colmar", year: "1923", country: "意大利", note: "Irma Colombo 为 Zeno Colò 缝制的 Colò 紧身赛服，助其在 1952 奥斯陆冬奥夺得速降金牌，是竞速雪服史上第一件标志性紧身赛服。", lines: ["ski"] },
-  { name: "Sparco", year: "1977", country: "意大利", note: "由 E. Glorioso 与 A. Parisi 创立于都灵，以防火赛车服起家，1978 年推出超越当时 FIA 标准的 11 秒防火服；1983 年 Nelson Piquet 穿 Sparco 赛服夺得 F1 世界冠军，2017 年 Prime SP-16 把赛服面料压到 240g/㎡。", lines: ["f1"] },
-  { name: "RS-TAICHI", year: "1975", country: "日本", note: "前铃木/本田厂队车手吉村太一创立于大阪，以「车手视角」开发轻薄 CE 护具与亚洲版型；1988 年 Kevin Schwantz 穿其连体皮衣赢下首个 500cc 分站冠军，2015 年 TECCELL 轻量化护胸与 T.I.P.S. 滑块延续了实用主义基因。", lines: ["moto"] },
-  { name: "Perfect Moment", year: "1984", country: "法国 / 美国", note: "滑雪运动员兼极限运动电影人 Thierry Donard 创立于霞慕尼，2010 年由 Max 与 Jane Gottschalk 重塑；所有雪服标配 RECCO® 救援系统，2025 年与 BWT Alpine F1 推出 20 件胶囊系列，把 F1 涂装带入雪道。", lines: ["ski"] },
-  { name: "Marlboro Yamaha", year: "1980s–1990s", country: "赞助文化 / 日本厂队", note: "Marlboro 并非服装制造商，而是 1980–90 年代世界摩托车锦标赛最重要的赞助商之一。其与 Yamaha 厂队合作形成的红白涂装、弧形视觉符号与胸前贴片阵列，深刻影响了连体皮衣、车队夹克与复古骑行服设计。本站将其作为赛事赞助文化档案收录，不代表任何烟草产品推广。", lines: ["moto"] },
-  { name: "PUMA Motorsport", year: "2004", country: "德国", note: "自 2004 年起成为 Scuderia Ferrari F1 车队官方服装伙伴，2025 年迎来合作二十周年，为法拉利车手打造 Nomex 防火赛服，同时把跃马红、白线与复古赛车夹克推向街头。", lines: ["f1"] }
+  { name: "Lewis Leathers", year: "1892", country: "英国", note: "英国最古老的机车皮衣品牌，前身 D. Lewis 从男装与飞行服转向摩托装备；1958 年推出 Lightning No.391，成为 Café Racer、Rockers 与朋克乐队的共同制服，2012 年起与 Comme des Garçons 的涂鸦标语联名轰动时装圈。", lines: ["moto"] ,
+    "website": "https://www.lewisleathers.com/",
+    "websiteLabel": "Lewis Leathers 官网",
+    "officialNote": "官网 Our Story 确认品牌 1892 年创立于伦敦 Great Portland Street，最初售卖成衣，一战后转向飞行员与驾车者服装，二战期间供应 RAF 并集中为摩托骑手制作皮衣，战后成为英国最著名机车服品牌；1950 年代中期瞄准 Ton-Up Boys 与后来的 Rockers，并在《NME》《Melody Maker》等音乐报刊投放广告，2003 年由 Derek Harris 接手并持续整理古董档案。",
+    "officialLinks": [
+      {
+        "label": "Our Story",
+        "url": "https://www.lewisleathers.com/products/lewis-leathers-wings-wheels-and-rock-n-roll"
+      }
+    ]
+  },
+  { name: "Colmar", year: "1923", country: "意大利", note: "Irma Colombo 为 Zeno Colò 缝制的 Colò 紧身赛服，助其在 1952 奥斯陆冬奥夺得速降金牌，是竞速雪服史上第一件标志性紧身赛服。", lines: ["ski"] ,
+    "website": "https://www.colmar.com/",
+    "websiteLabel": "Colmar 官网",
+    "officialNote": "官网 History 记载 1923 年 Mario 与 Irma Colombo 在蒙扎创立 Manifattura Mario Colombo & C.，最初生产毡帽与绑腿；与意大利冬季运动协会 FISI 及 Zeno Colò 合作时，Irma 把女式紧身衣常用的弹力尼龙嵌入侧片，做出「guaina Colò」夹克，1952 年 Colò 穿着它在奥斯陆冬奥称霸速降，该款在系列中延续至 1970 年代；品牌口号为「SPORT IN STYLE」。",
+    "officialLinks": [
+      {
+        "label": "Colmar History",
+        "url": "https://www.colmar.com/cn/history/history.html"
+      }
+    ]
+  },
+  { name: "Sparco", year: "1977", country: "意大利", note: "由 E. Glorioso 与 A. Parisi 创立于都灵，以防火赛车服起家，1978 年推出超越当时 FIA 标准的 11 秒防火服；1983 年 Nelson Piquet 穿 Sparco 赛服夺得 F1 世界冠军，2017 年 Prime SP-16 把赛服面料压到 240g/㎡。", lines: ["f1"] ,
+    "website": "https://www.sparco-official.com/",
+    "websiteLabel": "Sparco 官网",
+    "officialNote": "官网将产品划分为 Motorsport、Teamwork、Lifestyle、Gaming 四大板块，并展示 Martini Racing、Red Bull Racing、Gulf、Maserati Corse、M-Sport 等授权合作系列；赛车服、座椅、安全带与方向盘同属 Motorsport 核心防护体系。",
+    "officialLinks": [
+
+    ]
+  },
+  { name: "RS-TAICHI", year: "1975", country: "日本", note: "前铃木/本田厂队车手吉村太一创立于大阪，以「车手视角」开发轻薄 CE 护具与亚洲版型；1988 年 Kevin Schwantz 穿其连体皮衣赢下首个 500cc 分站冠军，2015 年 TECCELL 轻量化护胸与 T.I.P.S. 滑块延续了实用主义基因。", lines: ["moto"] ,
+    "website": "https://www.rs-taichi.com/",
+    "websiteLabel": "RS-TAICHI 官网",
+    "officialNote": "官网品牌概念以「LIVE THE MOMENT / その一瞬のために」为标语，强调「始终以车手视角、领先时代一步」；因日本当时缺少护具防护能力的公共标准，品牌率先以欧洲 CE 规格开发薄而轻的护具，并在竞赛款与民用款之间双向转化技术（例如可拆式连帽骑行衣）。",
+    "officialLinks": [
+      {
+        "label": "TAICHI 品牌概念",
+        "url": "https://www.rs-taichi.com/brand/"
+      }
+    ]
+  },
+  { name: "Perfect Moment", year: "1984", country: "法国 / 美国", note: "滑雪运动员兼极限运动电影人 Thierry Donard 创立于霞慕尼，2010 年由 Max 与 Jane Gottschalk 重塑；所有雪服标配 RECCO® 救援系统，2025 年与 BWT Alpine F1 推出 20 件胶囊系列，把 F1 涂装带入雪道。", lines: ["ski"] ,
+    "website": "https://www.perfectmoment.com/",
+    "websiteLabel": "Perfect Moment 官网",
+    "officialNote": "官网 About Us 自述：1984 年由极限运动电影人兼职业滑雪运动员 Thierry Donard 创立于霞慕尼，是「高性能奢华滑雪服与生活方式品牌」，把技术实力与时尚设计融合，让单品自然跨越雪道、城市与海滩；品牌使命是帮助穿着者体验「The Perfect Moment」。",
+    "officialLinks": [
+      {
+        "label": "About Us",
+        "url": "https://www.perfectmoment.com/us/en/about"
+      }
+    ]
+  },
+  { name: "Marlboro Yamaha", year: "1980s–1990s", country: "赞助文化 / 日本厂队", note: "Marlboro 并非服装制造商，而是 1980–90 年代世界摩托车锦标赛最重要的赞助商之一。其与 Yamaha 厂队合作形成的红白涂装、弧形视觉符号与胸前贴片阵列，深刻影响了连体皮衣、车队夹克与复古骑行服设计。本站将其作为赛事赞助文化档案收录，不代表任何烟草产品推广。", lines: ["moto"] ,
+    "website": null,
+    "websiteLabel": "无独立官网（赛事赞助文化档案）",
+    "officialNote": "本条目记录 1980–90 年代烟草赞助与 Yamaha 厂队涂装共同形成的机车服视觉文化，并非独立制造商或品牌，故不设官网；厂队与赛车历史可查 Yamaha Motor 官方网站。",
+    "officialLinks": [
+      {
+        "label": "Yamaha Motor 官网",
+        "url": "https://global.yamaha-motor.com/"
+      }
+    ]
+  },
+  { name: "PUMA Motorsport", year: "2004", country: "德国", note: "自 2004 年起成为 Scuderia Ferrari F1 车队官方服装伙伴，2025 年迎来合作二十周年，为法拉利车手打造 Nomex 防火赛服，同时把跃马红、白线与复古赛车夹克推向街头。", lines: ["f1"] ,
+    "website": "https://about.puma.com/en/this-is-puma/our-sports/motorsport",
+    "websiteLabel": "PUMA Motorsport 官方页",
+    "officialNote": "官网 Motorsport 页自述为「赛车装备领域的领先运动公司」，以防火轻量材料与安全技术为 F1 的 Scuderia Ferrari HP、McLaren Racing、Aston Martin Aramco F1 以及 WEC、IMSA、Formula E 等车队供货，并以「From Track to Street」把车手装备转化为街头系列。官方企业年表另记 2005 年起与法拉利合作，为 Michael Schumacher、Kimi Räikkönen、Fernando Alonso、Sebastian Vettel、Charles Leclerc 等提供赛车装备与周边。",
+    "officialLinks": [
+      {
+        "label": "PUMA 企业年表",
+        "url": "https://about.puma.com/en/puma/puma-timeline"
+      }
+    ]
+  }
 ];
 
 /* ===== 经典款式真实影像来源（Wikimedia Commons 开放授权） ===== */

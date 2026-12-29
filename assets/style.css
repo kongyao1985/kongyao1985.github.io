@@ -242,6 +242,15 @@ main { flex: 1; padding-top: 32px; padding-bottom: 80px; }
   font-size: 11.5px; color: var(--text-muted); font-family: var(--mono);
 }
 .brand-foot em { font-style: normal; color: var(--accent-text); font-family: var(--sans); font-weight: 600; }
+.brand-card-main { display: flex; flex-direction: column; gap: 10px; flex: 1; color: inherit; text-decoration: none; }
+.brand-card-main:hover { color: inherit; }
+.brand-site-link {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--border);
+  font-family: var(--mono); font-size: 11.5px; color: var(--accent-text); text-decoration: none;
+}
+.brand-site-link span { font-family: var(--sans); color: var(--text-muted); font-size: 11px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.brand-site-link:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 /* 品牌谱系徽章与分组 */
 .line-badges { display: flex; flex-wrap: wrap; gap: 5px; }
@@ -441,6 +450,21 @@ a.line-badge:hover { filter: brightness(1.15); }
   border-radius: 7px; padding: 6px 12px; font-size: 12.5px;
 }
 .fact-chip b { color: var(--accent-text); font-family: var(--mono); margin-right: 6px; }
+.official-block {
+  margin-top: 24px; padding: 18px 20px; border-radius: 10px;
+  border: 1px solid color-mix(in srgb, var(--accent) 40%, var(--border));
+  border-left: 3px solid var(--accent); background: var(--bg-soft);
+}
+.official-head {
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+  font-family: var(--mono); font-size: 11px; letter-spacing: .06em;
+  color: var(--accent-text); margin-bottom: 10px;
+}
+.official-head a { color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; }
+.official-block p { margin: 0; font-size: 13.5px; line-height: 1.85; color: var(--text-soft); }
+.official-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.official-links a { font-size: 12px; padding: 4px 10px; border: 1px solid var(--border); border-radius: 6px; color: var(--accent-text); text-decoration: none; background: var(--surface); }
+.official-links a:hover { border-color: var(--accent); }
 .two-col { display: grid; grid-template-columns: 1.4fr 1fr; gap: 28px; margin-top: 26px; }
 .milestone-list { border-left: 2px solid var(--border); padding-left: 18px; }
 .milestone { margin-bottom: 14px; font-size: 13.5px; }
@@ -459,6 +483,12 @@ a.line-badge:hover { filter: brightness(1.15); }
 .mb-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px; }
 .more-brand-card .mb-meta { font-size: 11.5px; color: var(--accent-text); font-family: var(--mono); margin-bottom: 8px; }
 .more-brand-card p { margin: 0; font-size: 13px; color: var(--text-soft); }
+.mb-official { margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--border); font-size: 12px; line-height: 1.7; color: var(--text-soft); }
+.mb-official b { display: inline-block; margin-right: 6px; color: var(--accent-text); font-family: var(--mono); font-size: 10.5px; }
+.mb-site-row { margin-top: 10px; }
+.mb-site { font-family: var(--mono); font-size: 11.5px; color: var(--accent-text); text-decoration: none; word-break: break-all; }
+.mb-site:hover { text-decoration: underline; text-underline-offset: 3px; }
+.mb-site.muted { color: var(--text-muted); }
 
 /* 搜索框 */
 .search-box { position: relative; width: 260px; max-width: 100%; }

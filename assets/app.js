@@ -84,12 +84,17 @@
   }
 
   function brandCard(b) {
-    return '<a class="brand-card" style="--brand-color:' + esc(b.color) + '" href="#/brand/' + esc(b.id) + '">' +
+    const siteLabel = b.websiteLabel || "官方网站";
+    const site = b.website
+      ? '<a class="brand-site-link" href="' + esc(b.website) + '" target="_blank" rel="noopener noreferrer" title="' + esc(siteLabel + '：' + b.website) + '">官网 ↗ <span>' + esc(siteLabel) + '</span></a>'
+      : '';
+    return '<article class="brand-card" style="--brand-color:' + esc(b.color) + '">' +
+      '<a class="brand-card-main" href="#/brand/' + esc(b.id) + '">' +
       '<div class="brand-top"><span class="brand-mark">' + esc(b.mark) + '</span><div>' +
       '<div class="brand-name">' + esc(b.name) + '</div><div class="brand-cn">' + esc(b.cn) + '</div></div></div>' +
       '<p>' + esc(b.summary) + '</p>' +
       lineBadges(b.lines, false) +
-      '<div class="brand-foot"><span>' + esc(b.country) + ' · ' + esc(b.founded) + '</span><em>查看档案 →</em></div></a>';
+      '<div class="brand-foot"><span>' + esc(b.country) + ' · ' + esc(b.founded) + '</span><em>查看档案 →</em></div></a>' + site + '</article>';
   }
 
   function classicItem(item) {
@@ -242,9 +247,16 @@
         '<p class="brand-group-desc">' + esc(l.desc) + '</p>' +
         (core.length ? '<div class="brand-subhead">CORE ARCHIVES · 核心档案</div><div class="brand-grid">' + core.map(brandCard).join("") + '</div>' : '') +
         (more.length ? '<div class="brand-subhead">EXTENDED ROSTER · 延伸谱系</div><div class="more-brand-grid">' + more.map(function (b) {
+          const site = b.website
+            ? '<a class="mb-site" href="' + esc(b.website) + '" target="_blank" rel="noopener noreferrer">' + esc(b.websiteLabel || "官方网站") + ' ↗</a>'
+            : '<span class="mb-site muted">' + esc(b.websiteLabel || "无独立官网") + '</span>';
+          const official = b.officialNote
+            ? '<div class="mb-official"><b>官网补充</b>' + esc(b.officialNote) + '</div>'
+            : '';
           return '<article class="more-brand-card"><div class="mb-head"><h3>' + esc(b.name) + '</h3>' +
             lineBadges(b.lines, false) + '</div>' +
-            '<div class="mb-meta">' + esc(b.country) + ' · ' + esc(b.year) + '</div><p>' + esc(b.note) + '</p></article>';
+            '<div class="mb-meta">' + esc(b.country) + ' · ' + esc(b.year) + '</div><p>' + esc(b.note) + '</p>' +
+            official + '<div class="mb-site-row">' + site + '</div></article>';
         }).join("") + '</div>' : '') +
         '</section>';
     }).join("");
@@ -255,7 +267,7 @@
         <div class="panel-header">
           <span class="panel-kicker">MANUFACTURERS · ${BRANDS.length} CORE + ${MORE_BRANDS.length} EXTENDED</span>
           <h1>厂牌档案</h1>
-          <p>按<strong>滑雪服</strong>、<strong>机车服</strong>、<strong>F1 赛车服</strong>三大谱系划分，共收录 ${allBrands.length} 家核心与延伸厂牌；HONDA、Alpinestars 等跨线厂牌会同时出现在对应谱系中。</p>
+          <p>按<strong>滑雪服</strong>、<strong>机车服</strong>、<strong>F1 赛车服</strong>三大谱系划分，共收录 ${allBrands.length} 家核心与延伸厂牌；HONDA、Alpinestars 等跨线厂牌会同时出现在对应谱系中。每家均附官方网站入口，并在档案中依据官网自述补充品牌理念与年表。</p>
         </div>
         <div class="notice"><strong>名称小注：</strong>常见名录里写作「WGsport」的，通常是日本 Goldwin 旗下的 <strong>GW SPORT</strong>（现 GOLDWIN MOTORCYCLE）；而「ascia」在本站按品类语境对应为 <strong>ASICS 亚瑟士</strong>。<strong>Marlboro Yamaha</strong> 则作为赛事赞助文化档案收录，用于解读 1980–90 年代红白涂装与机车服贴片美学，不代表任何产品推广。两处品牌名称与相关文化背景均已在档案中说明。</div>
         <div class="category-switch" id="brandLineSwitch">
@@ -300,6 +312,9 @@
             <span class="fact-chip"><b>谱系</b>${(b.lines || []).map(function (l) {
               return '<a href="#/brands/' + esc(l) + '">' + esc(LINE_SHORT[l] || l) + '</a>';
             }).join(" / ")}</span>
+            <span class="fact-chip"><b>官网</b>${b.website
+              ? '<a href="' + esc(b.website) + '" target="_blank" rel="noopener noreferrer">' + esc(b.websiteLabel || b.website) + ' ↗</a>'
+              : esc(b.websiteLabel || "无独立官网")}</span>
           </div>
         </div>
         <div class="prose">
@@ -307,6 +322,13 @@
           <h2>品牌故事</h2>
           ${b.story.map(function (p) { return '<p>' + esc(p) + '</p>'; }).join("")}
         </div>
+        ${b.officialNote ? '<div class="official-block">' +
+          '<div class="official-head"><span>OFFICIAL BRAND NOTE · 官网品牌档案</span>' +
+          (b.officialSource ? '<a href="' + esc(b.officialSource) + '" target="_blank" rel="noopener noreferrer">查看官网原文 ↗</a>' : '') + '</div>' +
+          '<p>' + esc(b.officialNote) + '</p>' +
+          ((b.officialLinks && b.officialLinks.length) ? '<div class="official-links">' + b.officialLinks.map(function (lk) {
+            return '<a href="' + esc(lk.url) + '" target="_blank" rel="noopener noreferrer">' + esc(lk.label) + ' ↗</a>';
+          }).join("") + '</div>' : '') + '</div>' : ''}
         <div class="two-col">
           <div>
             <h2 class="subhead">关键年表</h2>
