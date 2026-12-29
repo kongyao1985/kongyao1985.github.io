@@ -829,9 +829,9 @@ const ESSAYS = [
     content: `
       <p>这件 <strong>PHENIX LINE300 Jean Alesi F1 联名滑雪服</strong>，是日本老牌 PHENIX 菲尼克斯在 Vintage 90s 时期留下的赛车线标本。按藏品本体标签与现有描述，它对应传奇法国 F1 车手 <strong>Jean Alesi（让·阿莱西）</strong>的赛车线联名系列：阿莱西在 1990 年代效力法拉利，并于 1995 年加拿大站赢得个人首场 F1 分站冠军，是那一代车迷最鲜明的红色记忆之一。</p>
       <figure class="article-gallery">
-        <img src="assets/img/phenix-line300-jean-alesi-detail-01.jpg" alt="PHENIX LINE300 Jean Alesi 雪服正面细节">
+        <img src="assets/img/phenix-line300-jean-alesi-detail-01.jpg" alt="人物穿着 PHENIX LINE300 Jean Alesi 红白蓝赛车色滑雪服">
         <img src="assets/img/phenix-line300-jean-alesi-detail-02.jpg" alt="PHENIX LINE300 Jean Alesi 雪服拉头、徽章与配色细节">
-        <figcaption>藏品图：PHENIX LINE300 Jean Alesi 赛车线雪服，日本制，Vintage 90s。</figcaption>
+        <figcaption>左：PHENIX LINE300 Jean Alesi 赛车色雪服人物穿着图；右：雪服拉头、徽章与配色细节。图片由用户提供。</figcaption>
       </figure>
       <figure class="article-gallery">
         <img src="assets/img/classics/jean-alesi-1995.jpg" alt="Jean Alesi 1995 年驾驶法拉利 412T2，身穿红色 F1 赛服">
