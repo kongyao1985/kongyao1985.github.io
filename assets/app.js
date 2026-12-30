@@ -98,7 +98,9 @@
   }
 
   function classicItem(item) {
-    const images = item.images || [];
+    const story = (typeof CLASSIC_STORIES !== "undefined" && CLASSIC_STORIES[item.year + "|" + item.name]) || null;
+    const images = (story && story.images) || item.images || [];
+    const photoNote = (story && story.photoNote) || item.photoNote || "";
     const gallery = images.length
       ? '<div class="classic-gallery' + (images.length === 1 ? ' single' : '') + '">' + images.map(function (src, index) {
           const c = (typeof PHOTO_CREDITS !== "undefined" && PHOTO_CREDITS[src]) || {};
@@ -114,12 +116,27 @@
             '</figure>';
         }).join('') + '</div>'
       : '';
-    const note = item.photoNote
-      ? '<p class="classic-photo-note">' + esc(item.photoNote) + '</p>'
+    const note = photoNote
+      ? '<p class="classic-photo-note">' + esc(photoNote) + '</p>'
       : '';
+    let storyHtml = '';
+    if (story && story.paragraphs && story.paragraphs.length) {
+      const charCount = story.paragraphs.join('').replace(/\s/g, '').length;
+      const sources = (story.sources || []).map(function (source) {
+        return '<li><a href="' + esc(source.url) + '" target="_blank" rel="noopener noreferrer">' + esc(source.label) + '</a></li>';
+      }).join('');
+      storyHtml = '<details class="classic-story">' +
+        '<summary><span>阅读完整故事</span><small>' + charCount + ' 字 · 史料与来源</small></summary>' +
+        '<div class="classic-story-body">' + story.paragraphs.map(function (p) {
+          return '<p>' + esc(p) + '</p>';
+        }).join('') +
+        (sources ? '<div class="classic-story-sources"><h4>史料来源</h4><ul>' + sources + '</ul></div>' : '') +
+        '</div></details>';
+    }
     return '<article class="classic-item"><div class="classic-year">' + esc(item.year) + '</div>' +
       '<div class="classic-info"><h3>' + esc(item.name) + '</h3><p>' + esc(item.desc) + '</p></div>' +
-      '<div class="classic-meta">' + tagsHtml([item.brand, item.tag], true) + '</div>' + gallery + note + '</article>';
+      '<div class="classic-meta">' + tagsHtml([item.brand, item.tag], true) + '</div>' +
+      gallery + note + storyHtml + '</article>';
   }
 
   function essayCard(e) {

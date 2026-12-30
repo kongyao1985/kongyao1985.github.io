@@ -688,7 +688,7 @@ const MORE_BRANDS = [
   }
 ];
 
-/* ===== 经典款式真实影像来源（Wikimedia Commons 开放授权） ===== */
+/* ===== 经典款式真实影像来源（开放授权图片与品牌档案编辑图片） ===== */
 const PHOTO_CREDITS = {
   "assets/img/phenix-line300-jean-alesi-wearing-01.jpg": { caption: "PHENIX LINE300 Jean Alesi 赛车色雪服人物穿着图", author: "本站藏品", license: "用户提供图片" },
   "assets/img/phenix-line300-jean-alesi-detail-02.jpg": { caption: "PHENIX LINE300 Jean Alesi 联名雪服拉头、徽章与配色细节", author: "本站藏品", license: "用户提供藏品影像" },
@@ -720,6 +720,19 @@ const PHOTO_CREDITS = {
   "assets/img/classics/grosjean-vf20-2020.jpg": { caption: "2020 巴林站事故后 Haas VF-20 残骸，F1 展览「Survival」展区", author: "Hullian111", license: "CC BY-SA 4.0", page: "https://commons.wikimedia.org/wiki/File:Romain_Grosjean_Haas_VF-20_Remains_at_Formula_1_Exhibition,_London_01.jpg" },
   "assets/img/classics/f1-podium-2007.jpg": { caption: "2007 巴林大奖赛领奖台，F1 车手防火赛服", author: "Fractal 00", license: "CC BY 2.0", page: "https://commons.wikimedia.org/wiki/File:2007_Bahrain_GP_podium.jpg" },
   "assets/img/classics/ski-suit.jpg": { caption: "竞速滑雪服实物", author: "David Ring", license: "CC0", page: "https://commons.wikimedia.org/wiki/File:Ski_suit.jpg" },
+  "assets/img/classics/bogner-bogners-1948.jpg": { caption: "BOGNER 1948 年踩脚弹力滑雪裤历史档案图", author: "BOGNER", license: "© BOGNER，品牌历史资料图（仅作档案说明）", page: "https://www.bogner.com/en-us/s/history/71.html" },
+  "assets/img/classics/bogner-formula-w-1971.jpg": { caption: "BOGNER Formula W 紫黄红条纹滑雪服档案图", author: "BOGNER", license: "© BOGNER，品牌历史资料图（仅作档案说明）", page: "https://www.bogner.com/en-cz/the-formula-for-success/32.html" },
+  "assets/img/classics/bogner-formula-w-1971-detail.jpg": { caption: "BOGNER Formula W 彩色 W 图案细节档案图", author: "BOGNER", license: "© BOGNER，品牌历史资料图（仅作档案说明）", page: "https://www.bogner.com/en-cz/the-formula-for-success/32.html" },
+  "assets/img/classics/bogner-total-look-1975.jpg": { caption: "BOGNER 连体滑雪服 Total Look 档案图", author: "BOGNER", license: "© BOGNER，品牌历史资料图（仅作档案说明）", page: "https://www.bogner.com/en-us/s/with-formula-willy/77.html" },
+  "assets/img/classics/lewis-lightning-391-product.jpg": { caption: "Lewis Leathers Lightning No.391 现行产品图", author: "Lewis Leathers", license: "© Lewis Leathers，官网产品图（仅作档案说明）", page: "https://www.lewisleathers.com/products/lightning-no-391" },
+  "assets/img/classics/lewis-lightning-391-vintage.jpg": { caption: "Lewis Leathers Lightning No.391 复古目录图", author: "Lewis Leathers", license: "© Lewis Leathers，品牌档案图（仅作档案说明）", page: "https://www.lewisleathers.com/products/lightning-no-391" },
+  "assets/img/classics/dainese-t-age-1999.jpg": { caption: "Dainese T-Age 1999 皮革连体服历史图", author: "DAINESE", license: "© Dainese，品牌历史资料图（仅作档案说明）", page: "https://www.dainese.com/us/en/the-dainese-story/1991-1999.html" },
+  "assets/img/classics/dainese-d-air-2007.jpg": { caption: "Dainese D-air racing 2007 赛道气囊展开图", author: "DAINESE", license: "© Dainese，品牌历史资料图（仅作档案说明）", page: "https://www.dainese.com/nl/nl/the-dainese-story/2006-2010.html" },
+  "assets/img/classics/goldwin-gw-sport-1983.jpg": { caption: "Goldwin 1983 年 GW Sport 跨运动历史图", author: "Goldwin", license: "© Goldwin，品牌历史资料图（仅作档案说明）", page: "https://about.goldwin.co.jp/eng/about/history" },
+  "assets/img/classics/perfect-moment-alpine-2025-product.jpg": { caption: "Perfect Moment × BWT Alpine 2025 银色羽绒夹克", author: "Perfect Moment", license: "© Perfect Moment，品牌发布图（仅作档案说明）", page: "https://www.businesswire.com/news/home/20251204957573/en/Perfect-Moment-and-BWT-Alpine-F1-Team-Launch-Winter-Capsule-Collection-Fusing-Track-Precision-With-Mountain-Performance" },
+  "assets/img/classics/ellesse-jet-pants-1960s.jpg": { caption: "ellesse 原始 Jet Stripe Pants 历史图", author: "ellesse 品牌历史资料", license: "版权归原权利人所有（仅作档案说明）", page: "http://www.selectism.com/p/ellesse-sportswear-tailoring-history/" },
+  "assets/img/classics/ellesse-ski-jacket-1970s.jpg": { caption: "ellesse 1970 年代绗缝滑雪夹克档案图", author: "ellesse 品牌历史资料", license: "版权归原权利人所有（仅作档案说明）", page: "http://www.selectism.com/p/ellesse-sportswear-tailoring-history/" },
+  "assets/img/classics/fila-tomba-1990s-product.jpg": { caption: "1990 年代 FILA Ski Team Italia Tomba 夹克实物", author: "Le 7 Sorelle", license: "© 原权利人，商品档案图（仅作历史说明）", page: "https://www.le7sorelle.it/en/products/giacca-fila-ski-italia-tomba" },
 };
 
 /* ===== 经典款式档案 ===== */
