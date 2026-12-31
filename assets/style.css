@@ -295,11 +295,20 @@ a.line-badge:hover { filter: brightness(1.15); }
 .fact-chip a { color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; }
 
 /* 经典款式 */
-.classic-list { display: flex; flex-direction: column; gap: 10px; }
+.classic-list { display: flex; flex-direction: column; gap: 10px; container-type: inline-size; }
+.brand-related { margin-top: 34px; }
 .classic-item {
-  display: grid; grid-template-columns: 108px 1fr auto; gap: 18px; align-items: start;
+  display: grid; grid-template-columns: 108px minmax(0, 1fr) auto; gap: 18px; align-items: start;
   background: var(--surface); border: 1px solid var(--border);
   border-radius: 11px; padding: 16px 20px; transition: border-color .2s, background .2s;
+}
+@container (max-width: 720px) {
+  .classic-item { grid-template-columns: 1fr; gap: 8px; }
+  .classic-meta { justify-content: flex-start; }
+}
+.classic-list--compact .classic-info p,
+.classic-list--compact .classic-photo-note {
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
 }
 .classic-item:hover { border-color: color-mix(in srgb, var(--accent) 50%, var(--border)); background: var(--surface-hover); }
 .classic-year { font-family: var(--mono); font-size: 17px; font-weight: 700; color: var(--accent-text); }

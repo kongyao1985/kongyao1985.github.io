@@ -364,9 +364,12 @@
           <div>
             <h2 class="subhead">代表产品与符号</h2>
             <div class="signature-list">${b.signature.map(function (s) { return '<span class="tag tag-accent">' + esc(s) + '</span>'; }).join("")}</div>
-            ${related.length ? '<h2 class="subhead" style="margin-top:26px">入选经典档案</h2><div class="classic-list">' + related.map(classicItem).join("") + '</div>' : ''}
           </div>
         </div>
+        ${related.length ? '<div class="brand-related">' +
+          '<h2 class="subhead">入选经典档案</h2>' +
+          '<div class="classic-list classic-list--compact">' + related.map(classicItem).join("") + '</div>' +
+          '</div>' : ''}
       </div>
     `;
   }
