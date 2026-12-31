@@ -228,10 +228,23 @@ main { flex: 1; padding-top: 32px; padding-bottom: 80px; }
 .brand-card:hover { transform: translateY(-2px); border-color: color-mix(in srgb, var(--brand-color, var(--accent)) 60%, var(--border)); }
 .brand-top { display: flex; align-items: center; gap: 12px; }
 .brand-mark {
-  width: 44px; height: 44px; flex: none; border-radius: 9px;
+  width: 54px; height: 54px; flex: none; border-radius: 11px;
   display: grid; place-items: center; color: #fff;
   font-family: var(--mono); font-weight: 800; font-size: 16px; letter-spacing: .04em;
   background: var(--brand-color, var(--accent));
+}
+.brand-mark.has-image {
+  background: #151515;
+  border: 1px solid color-mix(in srgb, var(--brand-color, var(--accent)) 55%, var(--border));
+  box-shadow: 0 5px 16px rgba(0, 0, 0, .16);
+}
+.brand-mark.has-image img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
+.brand-card .brand-mark.has-image::after,
+.brand-hero .brand-mark.has-image::after {
+  content: "90s"; inset: auto 4px 4px auto; height: auto; padding: 2px 4px;
+  border-radius: 4px; background: rgba(10, 10, 10, .82); color: #fff;
+  font-family: var(--mono); font-size: 8px; font-weight: 700; line-height: 1.2;
+  letter-spacing: .04em; opacity: 1;
 }
 .brand-name { font-family: var(--mono); font-size: 17px; font-weight: 700; letter-spacing: .06em; line-height: 1.2; }
 .brand-cn { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
@@ -513,7 +526,7 @@ a.line-badge:hover { filter: brightness(1.15); }
 
 /* 品牌详情 */
 .brand-hero { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
-.brand-hero .brand-mark { width: 72px; height: 72px; font-size: 25px; border-radius: 14px; }
+.brand-hero .brand-mark { width: 88px; height: 88px; font-size: 25px; border-radius: 16px; }
 .brand-hero h1 { font-family: var(--mono); font-size: clamp(26px, 5vw, 40px); margin: 0; letter-spacing: .05em; }
 .brand-hero .brand-cn { font-size: 14px; margin-top: 4px; }
 .brand-hero .tagline { font-family: var(--serif); font-size: 18px; color: var(--text-soft); margin: 16px 0 0; }
@@ -625,5 +638,6 @@ a.line-badge:hover { filter: brightness(1.15); }
   .category-grid, .brand-grid, .more-brand-grid { grid-template-columns: 1fr; }
   .section { margin-top: 44px; }
   .section-title { font-size: 21px; }
-  .brand-hero .brand-mark { width: 56px; height: 56px; font-size: 20px; }
+  .brand-hero .brand-mark { width: 68px; height: 68px; font-size: 20px; }
+  .brand-card .brand-mark { width: 50px; height: 50px; }
 }

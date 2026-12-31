@@ -83,6 +83,14 @@
     }).join("") + '</div>';
   }
 
+  function brandMark(b) {
+    if (!b.icon) return '<span class="brand-mark">' + esc(b.mark) + '</span>';
+    const credit = (typeof PHOTO_CREDITS !== "undefined" && PHOTO_CREDITS[b.icon]) || {};
+    const title = b.iconTitle || credit.caption || (b.name + ' 90 年代经典服装');
+    return '<span class="brand-mark has-image" title="' + esc(title) + '">' +
+      '<img src="' + esc(b.icon) + '" alt="' + esc(title) + '" loading="lazy"></span>';
+  }
+
   function brandCard(b) {
     const siteLabel = b.websiteLabel || "官方网站";
     const site = b.website
@@ -90,7 +98,7 @@
       : '';
     return '<article class="brand-card" style="--brand-color:' + esc(b.color) + '">' +
       '<a class="brand-card-main" href="#/brand/' + esc(b.id) + '">' +
-      '<div class="brand-top"><span class="brand-mark">' + esc(b.mark) + '</span><div>' +
+      '<div class="brand-top">' + brandMark(b) + '<div>' +
       '<div class="brand-name">' + esc(b.name) + '</div><div class="brand-cn">' + esc(b.cn) + '</div></div></div>' +
       '<p>' + esc(b.summary) + '</p>' +
       lineBadges(b.lines, false) +
@@ -318,7 +326,7 @@
       <div class="panel" style="--brand-color:${esc(b.color)}">
         <div class="panel-header">
           <div class="brand-hero">
-            <span class="brand-mark">${esc(b.mark)}</span>
+            ${brandMark(b)}
             <div><h1>${esc(b.name)}</h1><div class="brand-cn">${esc(b.cn)}</div></div>
           </div>
           <p class="tagline">${esc(b.tagline)}</p>
